@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-12-11T09:10:47Z",
+ "generated_utc": "2026-12-12T05:13:53Z",
  "season_start": "2026-06-01",
- "last_day": "2026-11-29",
- "days_with_coverage": 105,
- "latest_km2": 77.7,
+ "last_day": "2026-12-11",
+ "days_with_coverage": 111,
+ "latest_km2": 51.2,
  "peak_km2": 2804.2,
  "peak_day": "2026-06-26"
 }

@@ -1,30 +1,30 @@
 {
- "generated_utc": "2026-12-11T08:54:11Z",
+ "generated_utc": "2026-12-12T05:07:18Z",
  "source": "Sentinel-1 RTC via Microsoft Planetary Computer (anonymous STAC)",
  "reference": "pre-monsoon VV dry-season median, 150 m (see monitor/reference)",
  "lookback_days": 12,
  "alert_floor_km2": 25.0,
- "latest_pass": "2026-12-10",
- "latest_pass_utc": "2026-12-10T12:56:09.761796Z",
- "new_scenes": 4,
+ "latest_pass": "2026-12-11",
+ "latest_pass_utc": "2026-12-11T00:59:54.083982Z",
+ "new_scenes": 3,
  "backlog_skipped": false,
  "skipped_dates": [],
- "coverage_fraction": 0.593,
- "total_flooded_km2": 0.1,
+ "coverage_fraction": 0.867,
+ "total_flooded_km2": 0.3,
  "passes": [
   {
-   "date": "2026-12-10",
-   "scenes": 4,
-   "total_flooded_km2": 0.1,
+   "date": "2026-12-11",
+   "scenes": 3,
+   "total_flooded_km2": 0.3,
    "flagged": 0,
-   "coverage_fraction": 0.593
+   "coverage_fraction": 0.867
   }
  ],
  "districts": [
   {
-   "district": "Gurdaspur",
-   "flooded_km2": 0.1,
-   "flooded_fraction": 0.0
+   "district": "Firozpur",
+   "flooded_km2": 0.3,
+   "flooded_fraction": 0.0001
   },
   {
    "district": "Amritsar",
@@ -52,7 +52,7 @@
    "flooded_fraction": 0.0
   },
   {
-   "district": "Firozpur",
+   "district": "Gurdaspur",
    "flooded_km2": 0.0,
    "flooded_fraction": 0.0
   },
