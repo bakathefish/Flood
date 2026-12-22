@@ -36,7 +36,7 @@ jobs:
       # the job log and produces no file; it must not fail the commit step.
       - name: forecast cycle
         run: python -m punjabflood.cli forecast
-        continue-on-error: true
+        continue-on-error: true  # BBMB connectivity is not guaranteed from CI runners; allow failure
         timeout-minutes: 35
       - name: commit the dated record
         run: |

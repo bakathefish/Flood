@@ -136,7 +136,10 @@ test('the committed feed resolves to a watch', () => {
     assert.ok(d.level_ft !== null && d.storage_fraction !== null);
     assert.ok(d.p.every((x) => typeof x === 'number'));
   }
-  assert.equal(r.snowmelt.applied, true);
+  // snowmelt.applied is seasonal: true when snowpack contributes, false in
+  // monsoon-only periods. The committed feed reflects the current cycle state.
+  assert.ok(r.snowmelt && typeof r.snowmelt.applied === 'boolean');
+  assert.ok(r.snowmelt.note && typeof r.snowmelt.note === 'string');
 });
 
 test('dates are formatted once per language, and a non-ISO date is null', () => {
