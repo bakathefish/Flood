@@ -1,31 +1,31 @@
 {
- "generated_utc": "2026-12-12T05:07:18Z",
+ "generated_utc": "2026-12-22T13:30:17Z",
  "source": "Sentinel-1 RTC via Microsoft Planetary Computer (anonymous STAC)",
  "reference": "pre-monsoon VV dry-season median, 150 m (see monitor/reference)",
  "lookback_days": 12,
  "alert_floor_km2": 25.0,
- "latest_pass": "2026-12-11",
- "latest_pass_utc": "2026-12-11T00:59:54.083982Z",
- "new_scenes": 3,
- "backlog_skipped": false,
- "skipped_dates": [],
- "coverage_fraction": 0.867,
- "total_flooded_km2": 0.3,
+ "latest_pass": "2026-12-20",
+ "latest_pass_utc": "2026-12-20T13:11:57.176350Z",
+ "new_scenes": 12,
+ "backlog_skipped": true,
+ "skipped_dates": [
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-18"
+ ],
+ "coverage_fraction": 0.0,
+ "total_flooded_km2": 0.0,
  "passes": [
   {
-   "date": "2026-12-11",
-   "scenes": 3,
-   "total_flooded_km2": 0.3,
+   "date": "2026-12-20",
+   "scenes": 1,
+   "total_flooded_km2": 0.0,
    "flagged": 0,
-   "coverage_fraction": 0.867
+   "coverage_fraction": 0.0
   }
  ],
  "districts": [
-  {
-   "district": "Firozpur",
-   "flooded_km2": 0.3,
-   "flooded_fraction": 0.0001
-  },
   {
    "district": "Amritsar",
    "flooded_km2": 0.0,
@@ -48,6 +48,11 @@
   },
   {
    "district": "Fatehgarh Sahib",
+   "flooded_km2": 0.0,
+   "flooded_fraction": 0.0
+  },
+  {
+   "district": "Firozpur",
    "flooded_km2": 0.0,
    "flooded_fraction": 0.0
   },
