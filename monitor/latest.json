@@ -1,40 +1,30 @@
 {
- "generated_utc": "2026-12-23T13:07:20Z",
+ "generated_utc": "2026-12-28T04:50:01Z",
  "source": "Sentinel-1 RTC via Microsoft Planetary Computer (anonymous STAC)",
  "reference": "pre-monsoon VV dry-season median, 150 m (see monitor/reference)",
  "lookback_days": 12,
  "alert_floor_km2": 25.0,
- "latest_pass": "2026-12-23",
- "latest_pass_utc": "2026-12-23T00:59:53.599902Z",
+ "latest_pass": "2026-12-27",
+ "latest_pass_utc": "2026-12-27T13:04:14.947658Z",
  "new_scenes": 3,
  "backlog_skipped": false,
  "skipped_dates": [],
- "coverage_fraction": 0.867,
- "total_flooded_km2": 0.8,
+ "coverage_fraction": 0.71,
+ "total_flooded_km2": 0.3,
  "passes": [
   {
-   "date": "2026-12-23",
+   "date": "2026-12-27",
    "scenes": 3,
-   "total_flooded_km2": 0.8,
+   "total_flooded_km2": 0.3,
    "flagged": 0,
-   "coverage_fraction": 0.867
+   "coverage_fraction": 0.71
   }
  ],
  "districts": [
   {
-   "district": "Rupnagar",
-   "flooded_km2": 0.4,
-   "flooded_fraction": 0.0003
-  },
-  {
    "district": "Firozpur",
    "flooded_km2": 0.3,
    "flooded_fraction": 0.0001
-  },
-  {
-   "district": "Gurdaspur",
-   "flooded_km2": 0.1,
-   "flooded_fraction": 0.0
   },
   {
    "district": "Amritsar",
@@ -58,6 +48,11 @@
   },
   {
    "district": "Fatehgarh Sahib",
+   "flooded_km2": 0.0,
+   "flooded_fraction": 0.0
+  },
+  {
+   "district": "Gurdaspur",
    "flooded_km2": 0.0,
    "flooded_fraction": 0.0
   },
@@ -103,6 +98,11 @@
   },
   {
    "district": "Patiala",
+   "flooded_km2": 0.0,
+   "flooded_fraction": 0.0
+  },
+  {
+   "district": "Rupnagar",
    "flooded_km2": 0.0,
    "flooded_fraction": 0.0
   },
