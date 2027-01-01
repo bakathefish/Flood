@@ -1,0 +1,3550 @@
+{
+  "issue_date": "2027-01-01",
+  "generated_utc": "2027-01-01T11:08:43+00:00",
+  "disclaimer": "Hazard watch computed from public data (BBMB bulletin, CWC storage, Open-Meteo rain forecasts, Punjab WRD travel times and thresholds). Not an official warning: the Punjab Water Resources Department, CWC, BBMB and IMD issue those.",
+  "dams": {
+    "Bhakra": {
+      "state": {
+        "level_ft": 1632.64,
+        "level_m": 497.62867200000005,
+        "storage_bcm": 3.70453,
+        "inflow_cusecs": 8896,
+        "outflow_cusecs": 8100,
+        "basis": "bbmb bulletin as on 03-11-2026 06:00"
+      },
+      "storage_fraction": 0.5947230695135656,
+      "headroom_bcm": 2.52447,
+      "absorption_cusecs": 34995.95688313572,
+      "base_inflow_cusecs": 897.4161263314081,
+      "recent_rain_mm": [
+        1.0118997891256198,
+        0.013703388795396692,
+        3.970085579446142,
+        11.175644717685701,
+        7.649742150949913,
+        0.2259404136395802
+      ],
+      "deterministic": {
+        "gfs_seamless": {
+          "qpf_mm_by_day": [
+            7.418094102519728,
+            1.6902986191894525,
+            0.10453219618594911,
+            0.0,
+            1.69486234961025
+          ],
+          "inflow_bcm_by_day": [
+            0.03335707555392628,
+            0.024356088849269042,
+            0.008920589928989158,
+            0.00643399720174115,
+            0.006879252448640771
+          ],
+          "horizons": {
+            "1": {
+              "dam": "Bhakra",
+              "horizon_days": 1,
+              "storage_bcm": 3.70453,
+              "capacity_bcm": 6.229,
+              "headroom_bcm": 2.52447,
+              "inflow_volume_bcm": 0.03335707555392628,
+              "absorption_bcm_per_day": 0.08562025230336007,
+              "hei": -0.41366723017329166,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.6522668232505664
+              ]
+            },
+            "2": {
+              "dam": "Bhakra",
+              "horizon_days": 2,
+              "storage_bcm": 3.70453,
+              "capacity_bcm": 6.229,
+              "headroom_bcm": 2.52447,
+              "inflow_volume_bcm": 0.05771316440319532,
+              "absorption_bcm_per_day": 0.08562025230336007,
+              "hei": -0.4235025429769666,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.6522668232505664,
+                3.5910026597964753
+              ]
+            },
+            "3": {
+              "dam": "Bhakra",
+              "horizon_days": 3,
+              "storage_bcm": 3.70453,
+              "capacity_bcm": 6.229,
+              "headroom_bcm": 2.52447,
+              "inflow_volume_bcm": 0.06663375433218448,
+              "absorption_bcm_per_day": 0.08562025230336007,
+              "hei": -0.43581586170780146,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.6522668232505664,
+                3.5910026597964753,
+                3.5143029974221043
+              ]
+            },
+            "4": {
+              "dam": "Bhakra",
+              "horizon_days": 4,
+              "storage_bcm": 3.70453,
+              "capacity_bcm": 6.229,
+              "headroom_bcm": 2.52447,
+              "inflow_volume_bcm": 0.07306775153392563,
+              "absorption_bcm_per_day": 0.08562025230336007,
+              "hei": -0.44852837657401096,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.6522668232505664,
+                3.5910026597964753,
+                3.5143029974221043,
+                3.4351167423204854
+              ]
+            },
+            "5": {
+              "dam": "Bhakra",
+              "horizon_days": 5,
+              "storage_bcm": 3.70453,
+              "capacity_bcm": 6.229,
+              "headroom_bcm": 2.52447,
+              "inflow_volume_bcm": 0.07994700398256639,
+              "absorption_bcm_per_day": 0.08562025230336007,
+              "hei": -0.46116941042450377,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.6522668232505664,
+                3.5910026597964753,
+                3.5143029974221043,
+                3.4351167423204854,
+                3.356375742465766
+              ]
+            }
+          }
+        },
+        "ecmwf_ifs025": {
+          "qpf_mm_by_day": [
+            4.624378960144245,
+            2.3146366904083036,
+            1.9467411188761095,
+            0.497746924723116,
+            1.4049996085391951
+          ],
+          "inflow_bcm_by_day": [
+            0.02519132028627852,
+            0.021032856598058692,
+            0.014000934595807474,
+            0.009264294119582454,
+            0.007763287276441802
+          ],
+          "horizons": {
+            "1": {
+              "dam": "Bhakra",
+              "horizon_days": 1,
+              "storage_bcm": 3.70453,
+              "capacity_bcm": 6.229,
+              "headroom_bcm": 2.52447,
+              "inflow_volume_bcm": 0.02519132028627852,
+              "absorption_bcm_per_day": 0.08562025230336007,
+              "hei": -0.4149781557259723,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.6441010679829184
+              ]
+            },
+            "2": {
+              "dam": "Bhakra",
+              "horizon_days": 2,
+              "storage_bcm": 3.70453,
+              "capacity_bcm": 6.229,
+              "headroom_bcm": 2.52447,
+              "inflow_volume_bcm": 0.04622417688433721,
+              "absorption_bcm_per_day": 0.08562025230336007,
+              "hei": -0.42534697828261087,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.6441010679829184,
+                3.579513672277617
+              ]
+            },
+            "3": {
+              "dam": "Bhakra",
+              "horizon_days": 3,
+              "storage_bcm": 3.70453,
+              "capacity_bcm": 6.229,
+              "headroom_bcm": 2.52447,
+              "inflow_volume_bcm": 0.060225111480144686,
+              "absorption_bcm_per_day": 0.08562025230336007,
+              "hei": -0.43684470146571447,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.6441010679829184,
+                3.579513672277617,
+                3.5078943545700647
+              ]
+            },
+            "4": {
+              "dam": "Bhakra",
+              "horizon_days": 4,
+              "storage_bcm": 3.70453,
+              "capacity_bcm": 6.229,
+              "headroom_bcm": 2.52447,
+              "inflow_volume_bcm": 0.06948940559972713,
+              "absorption_bcm_per_day": 0.08562025230336007,
+              "hei": -0.44910284212774326,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.6441010679829184,
+                3.579513672277617,
+                3.5078943545700647,
+                3.431538396386287
+              ]
+            },
+            "5": {
+              "dam": "Bhakra",
+              "horizon_days": 5,
+              "storage_bcm": 3.70453,
+              "capacity_bcm": 6.229,
+              "headroom_bcm": 2.52447,
+              "inflow_volume_bcm": 0.07725269287616894,
+              "absorption_bcm_per_day": 0.08562025230336007,
+              "hei": -0.461601953546417,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.6441010679829184,
+                3.579513672277617,
+                3.5078943545700647,
+                3.431538396386287,
+                3.353681431359369
+              ]
+            }
+          }
+        },
+        "ecmwf_aifs025_single": {
+          "qpf_mm_by_day": [
+            4.2627575873236125,
+            1.757819677044254,
+            1.8156904438963704,
+            0.650701696890404,
+            0.6796958421350558
+          ],
+          "inflow_bcm_by_day": [
+            0.024134336492471525,
+            0.01864586868303358,
+            0.012429620449201954,
+            0.008984155027225377,
+            0.005878332631134929
+          ],
+          "horizons": {
+            "1": {
+              "dam": "Bhakra",
+              "horizon_days": 1,
+              "storage_bcm": 3.70453,
+              "capacity_bcm": 6.229,
+              "headroom_bcm": 2.52447,
+              "inflow_volume_bcm": 0.024134336492471525,
+              "absorption_bcm_per_day": 0.08562025230336007,
+              "hei": -0.41514784328317367,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.6430440841891114
+              ]
+            },
+            "2": {
+              "dam": "Bhakra",
+              "horizon_days": 2,
+              "storage_bcm": 3.70453,
+              "capacity_bcm": 6.229,
+              "headroom_bcm": 2.52447,
+              "inflow_volume_bcm": 0.042780205175505105,
+              "absorption_bcm_per_day": 0.08562025230336007,
+              "hei": -0.42589987147715763,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.6430440841891114,
+                3.576069700568785
+              ]
+            },
+            "3": {
+              "dam": "Bhakra",
+              "horizon_days": 3,
+              "storage_bcm": 3.70453,
+              "capacity_bcm": 6.229,
+              "headroom_bcm": 2.52447,
+              "inflow_volume_bcm": 0.05520982562470706,
+              "absorption_bcm_per_day": 0.08562025230336007,
+              "hei": -0.4376498525100936,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.6430440841891114,
+                3.576069700568785,
+                3.502879068714627
+              ]
+            },
+            "4": {
+              "dam": "Bhakra",
+              "horizon_days": 4,
+              "storage_bcm": 3.70453,
+              "capacity_bcm": 6.229,
+              "headroom_bcm": 2.52447,
+              "inflow_volume_bcm": 0.06419398065193244,
+              "absorption_bcm_per_day": 0.08562025230336007,
+              "hei": -0.4499529665374069,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.6430440841891114,
+                3.576069700568785,
+                3.502879068714627,
+                3.426242971438492
+              ]
+            },
+            "5": {
+              "dam": "Bhakra",
+              "horizon_days": 5,
+              "storage_bcm": 3.70453,
+              "capacity_bcm": 6.229,
+              "headroom_bcm": 2.52447,
+              "inflow_volume_bcm": 0.07007231328306737,
+              "absorption_bcm_per_day": 0.08562025230336007,
+              "hei": -0.46275468746728743,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.6430440841891114,
+                3.576069700568785,
+                3.502879068714627,
+                3.426242971438492,
+                3.346501051766267
+              ]
+            }
+          }
+        },
+        "icon_seamless": {
+          "qpf_mm_by_day": [
+            6.649268833893579,
+            0.7750488937845539,
+            0.534628475359726,
+            0.0,
+            1.056461748612139
+          ],
+          "inflow_bcm_by_day": [
+            0.03110987472376344,
+            0.019962955452939003,
+            0.008273541754917338,
+            0.0062160310976036685,
+            0.005070117225649238
+          ],
+          "horizons": {
+            "1": {
+              "dam": "Bhakra",
+              "horizon_days": 1,
+              "storage_bcm": 3.70453,
+              "capacity_bcm": 6.229,
+              "headroom_bcm": 2.52447,
+              "inflow_volume_bcm": 0.03110987472376344,
+              "absorption_bcm_per_day": 0.08562025230336007,
+              "hei": -0.41402799447416866,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.6500196224204036
+              ]
+            },
+            "2": {
+              "dam": "Bhakra",
+              "horizon_days": 2,
+              "storage_bcm": 3.70453,
+              "capacity_bcm": 6.229,
+              "headroom_bcm": 2.52447,
+              "inflow_volume_bcm": 0.051072830176702444,
+              "absorption_bcm_per_day": 0.08562025230336007,
+              "hei": -0.4245685783319983,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.6500196224204036,
+                3.5843623255699826
+              ]
+            },
+            "3": {
+              "dam": "Bhakra",
+              "horizon_days": 3,
+              "storage_bcm": 3.70453,
+              "capacity_bcm": 6.229,
+              "headroom_bcm": 2.52447,
+              "inflow_volume_bcm": 0.05934637193161978,
+              "absorption_bcm_per_day": 0.08562025230336007,
+              "hei": -0.4369857737965099,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.6500196224204036,
+                3.5843623255699826,
+                3.50701561502154
+              ]
+            },
+            "4": {
+              "dam": "Bhakra",
+              "horizon_days": 4,
+              "storage_bcm": 3.70453,
+              "capacity_bcm": 6.229,
+              "headroom_bcm": 2.52447,
+              "inflow_volume_bcm": 0.06556240302922345,
+              "absorption_bcm_per_day": 0.08562025230336007,
+              "hei": -0.4497332808130064,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.6500196224204036,
+                3.5843623255699826,
+                3.50701561502154,
+                3.4276113938157837
+              ]
+            },
+            "5": {
+              "dam": "Bhakra",
+              "horizon_days": 5,
+              "storage_bcm": 3.70453,
+              "capacity_bcm": 6.229,
+              "headroom_bcm": 2.52447,
+              "inflow_volume_bcm": 0.07063252025487268,
+              "absorption_bcm_per_day": 0.08562025230336007,
+              "hei": -0.46266475216919695,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.6500196224204036,
+                3.5843623255699826,
+                3.50701561502154,
+                3.4276113938157837,
+                3.347061258738073
+              ]
+            }
+          }
+        },
+        "best_match": {
+          "qpf_mm_by_day": [
+            5.2460973220859195,
+            1.5893954451662404,
+            1.777687079545962,
+            0.37452142509433406,
+            1.998362731192348
+          ],
+          "inflow_bcm_by_day": [
+            0.027008542060973053,
+            0.019922627991138146,
+            0.012621901106602188,
+            0.008661433503754633,
+            0.008623591911869477
+          ],
+          "horizons": {
+            "1": {
+              "dam": "Bhakra",
+              "horizon_days": 1,
+              "storage_bcm": 3.70453,
+              "capacity_bcm": 6.229,
+              "headroom_bcm": 2.52447,
+              "inflow_volume_bcm": 0.027008542060973053,
+              "absorption_bcm_per_day": 0.08562025230336007,
+              "hei": -0.4146864200100156,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.645918289757613
+              ]
+            },
+            "2": {
+              "dam": "Bhakra",
+              "horizon_days": 2,
+              "storage_bcm": 3.70453,
+              "capacity_bcm": 6.229,
+              "headroom_bcm": 2.52447,
+              "inflow_volume_bcm": 0.0469311700521112,
+              "absorption_bcm_per_day": 0.08562025230336007,
+              "hei": -0.4252334780148673,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.645918289757613,
+                3.580220665445391
+              ]
+            },
+            "3": {
+              "dam": "Bhakra",
+              "horizon_days": 3,
+              "storage_bcm": 3.70453,
+              "capacity_bcm": 6.229,
+              "headroom_bcm": 2.52447,
+              "inflow_volume_bcm": 0.05955307115871339,
+              "absorption_bcm_per_day": 0.08562025230336007,
+              "hei": -0.43695259042404344,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.645918289757613,
+                3.580220665445391,
+                3.507222314248633
+              ]
+            },
+            "4": {
+              "dam": "Bhakra",
+              "horizon_days": 4,
+              "storage_bcm": 3.70453,
+              "capacity_bcm": 6.229,
+              "headroom_bcm": 2.52447,
+              "inflow_volume_bcm": 0.06821450466246802,
+              "absorption_bcm_per_day": 0.08562025230336007,
+              "hei": -0.449307513975112,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.645918289757613,
+                3.580220665445391,
+                3.507222314248633,
+                3.4302634954490276
+              ]
+            },
+            "5": {
+              "dam": "Bhakra",
+              "horizon_days": 5,
+              "storage_bcm": 3.70453,
+              "capacity_bcm": 6.229,
+              "headroom_bcm": 2.52447,
+              "inflow_volume_bcm": 0.0768380965743375,
+              "absorption_bcm_per_day": 0.08562025230336007,
+              "hei": -0.46166851259310693,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.645918289757613,
+                3.580220665445391,
+                3.507222314248633,
+                3.4302634954490276,
+                3.353266835057537
+              ]
+            }
+          }
+        }
+      },
+      "ensemble": {
+        "1": {
+          "n_members": 51,
+          "p_exhaustion": 0.0,
+          "hei_q10": -0.41589124089153606,
+          "hei_q50": -0.4151763539881528,
+          "hei_q90": -0.4144019402327991,
+          "peak_release_q50_cusecs": 0.0,
+          "peak_release_q90_cusecs": 0.0,
+          "median_day_of_exhaustion": null,
+          "p_exhaustion_model_error": 0.0,
+          "peak_release_q50_model_error_cusecs": 0.0,
+          "peak_release_q90_model_error_cusecs": 0.0,
+          "n_error_draws": 200,
+          "error_sd_bcm_per_day": 0.04314098630807664,
+          "error_acf1": 0.10071677100847436,
+          "p_exhaustion_flood_scale": 0.0,
+          "peak_release_q50_flood_scale_cusecs": 0.0,
+          "peak_release_q90_flood_scale_cusecs": 0.0,
+          "flood_scale_log_sd": 0.13872781109658971
+        },
+        "2": {
+          "n_members": 51,
+          "p_exhaustion": 0.0,
+          "hei_q10": -0.42669696238343724,
+          "hei_q50": -0.42505544786358024,
+          "hei_q90": -0.42350878335915015,
+          "peak_release_q50_cusecs": 0.0,
+          "peak_release_q90_cusecs": 0.0,
+          "median_day_of_exhaustion": null,
+          "p_exhaustion_model_error": 0.0,
+          "peak_release_q50_model_error_cusecs": 0.0,
+          "peak_release_q90_model_error_cusecs": 0.0,
+          "n_error_draws": 200,
+          "error_sd_bcm_per_day": 0.04314098630807664,
+          "error_acf1": 0.10071677100847436,
+          "p_exhaustion_flood_scale": 0.0,
+          "peak_release_q50_flood_scale_cusecs": 0.0,
+          "peak_release_q90_flood_scale_cusecs": 0.0,
+          "flood_scale_log_sd": 0.13872781109658971
+        },
+        "3": {
+          "n_members": 51,
+          "p_exhaustion": 0.0,
+          "hei_q10": -0.4383398292113359,
+          "hei_q50": -0.435921579096872,
+          "hei_q90": -0.43316457360332167,
+          "peak_release_q50_cusecs": 0.0,
+          "peak_release_q90_cusecs": 0.0,
+          "median_day_of_exhaustion": null,
+          "p_exhaustion_model_error": 0.0,
+          "peak_release_q50_model_error_cusecs": 0.0,
+          "peak_release_q90_model_error_cusecs": 0.0,
+          "n_error_draws": 200,
+          "error_sd_bcm_per_day": 0.04314098630807664,
+          "error_acf1": 0.10071677100847436,
+          "p_exhaustion_flood_scale": 0.0,
+          "peak_release_q50_flood_scale_cusecs": 0.0,
+          "peak_release_q90_flood_scale_cusecs": 0.0,
+          "flood_scale_log_sd": 0.13872781109658971
+        },
+        "4": {
+          "n_members": 51,
+          "p_exhaustion": 0.0,
+          "hei_q10": -0.451127613160289,
+          "hei_q50": -0.4478477040726494,
+          "hei_q90": -0.44415675277350536,
+          "peak_release_q50_cusecs": 0.0,
+          "peak_release_q90_cusecs": 0.0,
+          "median_day_of_exhaustion": null,
+          "p_exhaustion_model_error": 0.0,
+          "peak_release_q50_model_error_cusecs": 0.0,
+          "peak_release_q90_model_error_cusecs": 0.0,
+          "n_error_draws": 200,
+          "error_sd_bcm_per_day": 0.04314098630807664,
+          "error_acf1": 0.10071677100847436,
+          "p_exhaustion_flood_scale": 0.0,
+          "peak_release_q50_flood_scale_cusecs": 0.0,
+          "peak_release_q90_flood_scale_cusecs": 0.0,
+          "flood_scale_log_sd": 0.13872781109658971
+        },
+        "5": {
+          "n_members": 51,
+          "p_exhaustion": 0.0,
+          "hei_q10": -0.4639366552982326,
+          "hei_q50": -0.4597319226682912,
+          "hei_q90": -0.45578677533572487,
+          "peak_release_q50_cusecs": 0.0,
+          "peak_release_q90_cusecs": 0.0,
+          "median_day_of_exhaustion": null,
+          "p_exhaustion_model_error": 0.0,
+          "peak_release_q50_model_error_cusecs": 0.0,
+          "peak_release_q90_model_error_cusecs": 0.0,
+          "n_error_draws": 200,
+          "error_sd_bcm_per_day": 0.04314098630807664,
+          "error_acf1": 0.10071677100847436,
+          "p_exhaustion_flood_scale": 0.0,
+          "peak_release_q50_flood_scale_cusecs": 0.0,
+          "peak_release_q90_flood_scale_cusecs": 0.0,
+          "flood_scale_log_sd": 0.13872781109658971
+        }
+      },
+      "snowmelt": {
+        "applied": false,
+        "note": "no melt inputs this cycle; the snowmelt term contributes nothing"
+      },
+      "rule_curve": {
+        "vintage": "2019 chart (CBIP RTDSS presentation, page 44)",
+        "points": [
+          {
+            "month": 7,
+            "day": 31,
+            "level_ft": 1650.0
+          },
+          {
+            "month": 8,
+            "day": 15,
+            "level_ft": 1670.0
+          },
+          {
+            "month": 8,
+            "day": 31,
+            "level_ft": 1680.0
+          }
+        ],
+        "level_ft_by_day": [
+          1650.0,
+          1650.0,
+          1650.0,
+          1650.0,
+          1650.0
+        ],
+        "capacity_bcm_by_day": [
+          4.510243999999999,
+          4.510243999999999,
+          4.510243999999999,
+          4.510243999999999,
+          4.510243999999999
+        ],
+        "headroom_day1_bcm": 0.8057139999999992,
+        "deterministic": {
+          "1": {
+            "dam": "Bhakra",
+            "horizon_days": 1,
+            "storage_bcm": 3.70453,
+            "capacity_bcm": 4.510243999999999,
+            "headroom_bcm": 0.8057139999999992,
+            "inflow_volume_bcm": 0.024134336492471525,
+            "absorption_bcm_per_day": 0.08562025230336007,
+            "hei": -0.19227339270577995,
+            "forced_release_bcm": 0.0,
+            "day_of_exhaustion": null,
+            "release_by_day_cusecs": [
+              0.0
+            ],
+            "storage_by_day_bcm": [
+              3.6430440841891114
+            ]
+          },
+          "2": {
+            "dam": "Bhakra",
+            "horizon_days": 2,
+            "storage_bcm": 3.70453,
+            "capacity_bcm": 4.510243999999999,
+            "headroom_bcm": 0.8057139999999992,
+            "inflow_volume_bcm": 0.042780205175505105,
+            "absorption_bcm_per_day": 0.08562025230336007,
+            "hei": -0.20712278524869482,
+            "forced_release_bcm": 0.0,
+            "day_of_exhaustion": null,
+            "release_by_day_cusecs": [
+              0.0,
+              0.0
+            ],
+            "storage_by_day_bcm": [
+              3.6430440841891114,
+              3.576069700568785
+            ]
+          },
+          "3": {
+            "dam": "Bhakra",
+            "horizon_days": 3,
+            "storage_bcm": 3.70453,
+            "capacity_bcm": 4.510243999999999,
+            "headroom_bcm": 0.8057139999999992,
+            "inflow_volume_bcm": 0.05520982562470706,
+            "absorption_bcm_per_day": 0.08562025230336007,
+            "hei": -0.22335042877621974,
+            "forced_release_bcm": 0.0,
+            "day_of_exhaustion": null,
+            "release_by_day_cusecs": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "storage_by_day_bcm": [
+              3.6430440841891114,
+              3.576069700568785,
+              3.502879068714627
+            ]
+          },
+          "4": {
+            "dam": "Bhakra",
+            "horizon_days": 4,
+            "storage_bcm": 3.70453,
+            "capacity_bcm": 4.510243999999999,
+            "headroom_bcm": 0.8057139999999992,
+            "inflow_volume_bcm": 0.06419398065193244,
+            "absorption_bcm_per_day": 0.08562025230336007,
+            "hei": -0.2403419922650542,
+            "forced_release_bcm": 0.0,
+            "day_of_exhaustion": null,
+            "release_by_day_cusecs": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "storage_by_day_bcm": [
+              3.6430440841891114,
+              3.576069700568785,
+              3.502879068714627,
+              3.426242971438492
+            ]
+          },
+          "5": {
+            "dam": "Bhakra",
+            "horizon_days": 5,
+            "storage_bcm": 3.70453,
+            "capacity_bcm": 4.510243999999999,
+            "headroom_bcm": 0.8057139999999992,
+            "inflow_volume_bcm": 0.07007231328306737,
+            "absorption_bcm_per_day": 0.08562025230336007,
+            "hei": -0.25802217091441887,
+            "forced_release_bcm": 0.0,
+            "day_of_exhaustion": null,
+            "release_by_day_cusecs": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "storage_by_day_bcm": [
+              3.6430440841891114,
+              3.576069700568785,
+              3.502879068714627,
+              3.426242971438492,
+              3.346501051766267
+            ]
+          }
+        },
+        "ensemble": {
+          "1": {
+            "n_members": 51,
+            "p_exhaustion": 0.0,
+            "hei_q10": -0.19330008299182425,
+            "hei_q50": -0.19231276822101045,
+            "hei_q90": -0.19124324220820535,
+            "peak_release_q50_cusecs": 0.0,
+            "peak_release_q90_cusecs": 0.0,
+            "median_day_of_exhaustion": null,
+            "p_exhaustion_model_error": 0.0,
+            "peak_release_q50_model_error_cusecs": 0.0,
+            "peak_release_q90_model_error_cusecs": 0.0,
+            "n_error_draws": 200,
+            "error_sd_bcm_per_day": 0.04314098630807664,
+            "error_acf1": 0.10071677100847436,
+            "p_exhaustion_flood_scale": 0.0,
+            "peak_release_q50_flood_scale_cusecs": 0.0,
+            "peak_release_q90_flood_scale_cusecs": 0.0,
+            "flood_scale_log_sd": 0.13872781109658971
+          },
+          "2": {
+            "n_members": 51,
+            "p_exhaustion": 0.0,
+            "hei_q10": -0.20822363018196577,
+            "hei_q50": -0.20595657014171312,
+            "hei_q90": -0.20382050539707958,
+            "peak_release_q50_cusecs": 0.0,
+            "peak_release_q90_cusecs": 0.0,
+            "median_day_of_exhaustion": null,
+            "p_exhaustion_model_error": 0.0,
+            "peak_release_q50_model_error_cusecs": 0.0,
+            "peak_release_q90_model_error_cusecs": 0.0,
+            "n_error_draws": 200,
+            "error_sd_bcm_per_day": 0.04314098630807664,
+            "error_acf1": 0.10071677100847436,
+            "p_exhaustion_flood_scale": 0.0,
+            "peak_release_q50_flood_scale_cusecs": 0.0,
+            "peak_release_q90_flood_scale_cusecs": 0.0,
+            "flood_scale_log_sd": 0.13872781109658971
+          },
+          "3": {
+            "n_members": 51,
+            "p_exhaustion": 0.0,
+            "hei_q10": -0.22430334060804938,
+            "hei_q50": -0.22096354791324266,
+            "hei_q90": -0.21715590752409192,
+            "peak_release_q50_cusecs": 0.0,
+            "peak_release_q90_cusecs": 0.0,
+            "median_day_of_exhaustion": null,
+            "p_exhaustion_model_error": 0.0,
+            "peak_release_q50_model_error_cusecs": 0.0,
+            "peak_release_q90_model_error_cusecs": 0.0,
+            "n_error_draws": 200,
+            "error_sd_bcm_per_day": 0.04314098630807664,
+            "error_acf1": 0.10071677100847436,
+            "p_exhaustion_flood_scale": 0.0,
+            "peak_release_q50_flood_scale_cusecs": 0.0,
+            "peak_release_q90_flood_scale_cusecs": 0.0,
+            "flood_scale_log_sd": 0.13872781109658971
+          },
+          "4": {
+            "n_members": 51,
+            "p_exhaustion": 0.0,
+            "hei_q10": -0.2419642711958466,
+            "hei_q50": -0.23743446001336796,
+            "hei_q90": -0.23233696736277779,
+            "peak_release_q50_cusecs": 0.0,
+            "peak_release_q90_cusecs": 0.0,
+            "median_day_of_exhaustion": null,
+            "p_exhaustion_model_error": 0.0,
+            "peak_release_q50_model_error_cusecs": 0.0,
+            "peak_release_q90_model_error_cusecs": 0.0,
+            "n_error_draws": 200,
+            "error_sd_bcm_per_day": 0.04314098630807664,
+            "error_acf1": 0.10071677100847436,
+            "p_exhaustion_flood_scale": 0.0,
+            "peak_release_q50_flood_scale_cusecs": 0.0,
+            "peak_release_q90_flood_scale_cusecs": 0.0,
+            "flood_scale_log_sd": 0.13872781109658971
+          },
+          "5": {
+            "n_members": 51,
+            "p_exhaustion": 0.0,
+            "hei_q10": -0.2596545610066085,
+            "hei_q50": -0.2538474961223351,
+            "hei_q90": -0.24839893885258296,
+            "peak_release_q50_cusecs": 0.0,
+            "peak_release_q90_cusecs": 0.0,
+            "median_day_of_exhaustion": null,
+            "p_exhaustion_model_error": 0.0,
+            "peak_release_q50_model_error_cusecs": 0.0,
+            "peak_release_q90_model_error_cusecs": 0.0,
+            "n_error_draws": 200,
+            "error_sd_bcm_per_day": 0.04314098630807664,
+            "error_acf1": 0.10071677100847436,
+            "p_exhaustion_flood_scale": 0.0,
+            "peak_release_q50_flood_scale_cusecs": 0.0,
+            "peak_release_q90_flood_scale_cusecs": 0.0,
+            "flood_scale_log_sd": 0.13872781109658971
+          }
+        }
+      },
+      "forced_release_median_cusecs_by_day": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Pong": {
+      "state": {
+        "level_ft": 1357.15,
+        "level_m": 413.65932000000004,
+        "storage_bcm": 3.7019367730639785,
+        "inflow_cusecs": 2039,
+        "outflow_cusecs": 13916,
+        "basis": "bbmb bulletin as on 03-11-2026 06:00"
+      },
+      "storage_fraction": 0.6012565816248138,
+      "headroom_bcm": 2.4550632269360215,
+      "absorption_cusecs": 45600.0,
+      "base_inflow_cusecs": 0.0,
+      "recent_rain_mm": [
+        4.617053405649279,
+        0.3101504924991956,
+        10.662732634739418,
+        10.817042018724516,
+        3.2226712259722334,
+        0.051120182363757934
+      ],
+      "deterministic": {
+        "gfs_seamless": {
+          "qpf_mm_by_day": [
+            4.593558794398981,
+            2.123309047507205,
+            0.20100937514184286,
+            0.0,
+            0.23019632633586037
+          ],
+          "inflow_bcm_by_day": [
+            0.011007591627482929,
+            0.013061583842579544,
+            0.005517965898584028,
+            0.0021582386024814036,
+            0.0008517925983414906
+          ],
+          "horizons": {
+            "1": {
+              "dam": "Pong",
+              "horizon_days": 1,
+              "storage_bcm": 3.7019367730639785,
+              "capacity_bcm": 6.157,
+              "headroom_bcm": 2.4550632269360215,
+              "inflow_volume_bcm": 0.011007591627482929,
+              "absorption_bcm_per_day": 0.1115638448770253,
+              "hei": -0.4150754393674783,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.601380519814436
+              ]
+            },
+            "2": {
+              "dam": "Pong",
+              "horizon_days": 2,
+              "storage_bcm": 3.7019367730639785,
+              "capacity_bcm": 6.157,
+              "headroom_bcm": 2.4550632269360215,
+              "inflow_volume_bcm": 0.024069175470062473,
+              "absorption_bcm_per_day": 0.1115638448770253,
+              "hei": -0.4310738575962335,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.601380519814436,
+                3.5028782587799907
+              ]
+            },
+            "3": {
+              "dam": "Pong",
+              "horizon_days": 3,
+              "storage_bcm": 3.7019367730639785,
+              "capacity_bcm": 6.157,
+              "headroom_bcm": 2.4550632269360215,
+              "inflow_volume_bcm": 0.0295871413686465,
+              "absorption_bcm_per_day": 0.1115638448770253,
+              "hei": -0.4482974858207651,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.601380519814436,
+                3.5028782587799907,
+                3.3968323798015496
+              ]
+            },
+            "4": {
+              "dam": "Pong",
+              "horizon_days": 4,
+              "storage_bcm": 3.7019367730639785,
+              "capacity_bcm": 6.157,
+              "headroom_bcm": 2.4550632269360215,
+              "inflow_volume_bcm": 0.031745379971127904,
+              "absorption_bcm_per_day": 0.1115638448770253,
+              "hei": -0.4660667900719498,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.601380519814436,
+                3.5028782587799907,
+                3.3968323798015496,
+                3.287426773527006
+              ]
+            },
+            "5": {
+              "dam": "Pong",
+              "horizon_days": 5,
+              "storage_bcm": 3.7019367730639785,
+              "capacity_bcm": 6.157,
+              "headroom_bcm": 2.4550632269360215,
+              "inflow_volume_bcm": 0.032597172569469396,
+              "absorption_bcm_per_day": 0.1115638448770253,
+              "hei": -0.4840482830520836,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.601380519814436,
+                3.5028782587799907,
+                3.3968323798015496,
+                3.287426773527006,
+                3.1767147212483224
+              ]
+            }
+          }
+        },
+        "ecmwf_ifs025": {
+          "qpf_mm_by_day": [
+            3.7989472223063445,
+            2.8744298547961353,
+            4.423674849112153,
+            0.7895380125033664,
+            0.6053535386791971
+          ],
+          "inflow_bcm_by_day": [
+            0.00992307349107638,
+            0.012487988862637396,
+            0.01204914479993846,
+            0.010064786580508536,
+            0.004034726961391406
+          ],
+          "horizons": {
+            "1": {
+              "dam": "Pong",
+              "horizon_days": 1,
+              "storage_bcm": 3.7019367730639785,
+              "capacity_bcm": 6.157,
+              "headroom_bcm": 2.4550632269360215,
+              "inflow_volume_bcm": 0.00992307349107638,
+              "absorption_bcm_per_day": 0.1115638448770253,
+              "hei": -0.4152515832908836,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.60029600167803
+              ]
+            },
+            "2": {
+              "dam": "Pong",
+              "horizon_days": 2,
+              "storage_bcm": 3.7019367730639785,
+              "capacity_bcm": 6.157,
+              "headroom_bcm": 2.4550632269360215,
+              "inflow_volume_bcm": 0.022411062353713776,
+              "absorption_bcm_per_day": 0.1115638448770253,
+              "hei": -0.43134316295864195,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.60029600167803,
+                3.501220145663642
+              ]
+            },
+            "3": {
+              "dam": "Pong",
+              "horizon_days": 3,
+              "storage_bcm": 3.7019367730639785,
+              "capacity_bcm": 6.157,
+              "headroom_bcm": 2.4550632269360215,
+              "inflow_volume_bcm": 0.034460207153652236,
+              "absorption_bcm_per_day": 0.1115638448770253,
+              "hei": -0.4475060182578277,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.60029600167803,
+                3.501220145663642,
+                3.4017054455865554
+              ]
+            },
+            "4": {
+              "dam": "Pong",
+              "horizon_days": 4,
+              "storage_bcm": 3.7019367730639785,
+              "capacity_bcm": 6.157,
+              "headroom_bcm": 2.4550632269360215,
+              "inflow_volume_bcm": 0.04452499373416077,
+              "absorption_bcm_per_day": 0.1115638448770253,
+              "hei": -0.4639911665924902,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.60029600167803,
+                3.501220145663642,
+                3.4017054455865554,
+                3.300206387290039
+              ]
+            },
+            "5": {
+              "dam": "Pong",
+              "horizon_days": 5,
+              "storage_bcm": 3.7019367730639785,
+              "capacity_bcm": 6.157,
+              "headroom_bcm": 2.4550632269360215,
+              "inflow_volume_bcm": 0.04855972069555218,
+              "absorption_bcm_per_day": 0.1115638448770253,
+              "hei": -0.48145569768159746,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.60029600167803,
+                3.501220145663642,
+                3.4017054455865554,
+                3.300206387290039,
+                3.192677269374405
+              ]
+            }
+          }
+        },
+        "ecmwf_aifs025_single": {
+          "qpf_mm_by_day": [
+            3.3562699162093903,
+            1.8002506994160998,
+            4.2459372564381,
+            1.5259999543902896,
+            0.8514632247516707
+          ],
+          "inflow_bcm_by_day": [
+            0.009318889530133804,
+            0.010063241404682967,
+            0.009607905156307488,
+            0.009978224031029546,
+            0.005057612717359711
+          ],
+          "horizons": {
+            "1": {
+              "dam": "Pong",
+              "horizon_days": 1,
+              "storage_bcm": 3.7019367730639785,
+              "capacity_bcm": 6.157,
+              "headroom_bcm": 2.4550632269360215,
+              "inflow_volume_bcm": 0.009318889530133804,
+              "absorption_bcm_per_day": 0.1115638448770253,
+              "hei": -0.41534971289311556,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.5996918177170873
+              ]
+            },
+            "2": {
+              "dam": "Pong",
+              "horizon_days": 2,
+              "storage_bcm": 3.7019367730639785,
+              "capacity_bcm": 6.157,
+              "headroom_bcm": 2.4550632269360215,
+              "inflow_volume_bcm": 0.01938213093481677,
+              "absorption_bcm_per_day": 0.1115638448770253,
+              "hei": -0.4318351121902315,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.5996918177170873,
+                3.4981912142447453
+              ]
+            },
+            "3": {
+              "dam": "Pong",
+              "horizon_days": 3,
+              "storage_bcm": 3.7019367730639785,
+              "capacity_bcm": 6.157,
+              "headroom_bcm": 2.4550632269360215,
+              "inflow_volume_bcm": 0.028990036091124258,
+              "absorption_bcm_per_day": 0.1115638448770253,
+              "hei": -0.448394465726161,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.5996918177170873,
+                3.4981912142447453,
+                3.396235274524028
+              ]
+            },
+            "4": {
+              "dam": "Pong",
+              "horizon_days": 4,
+              "storage_bcm": 3.7019367730639785,
+              "capacity_bcm": 6.157,
+              "headroom_bcm": 2.4550632269360215,
+              "inflow_volume_bcm": 0.038968260122153806,
+              "absorption_bcm_per_day": 0.1115638448770253,
+              "hei": -0.4648936732697692,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.5996918177170873,
+                3.4981912142447453,
+                3.396235274524028,
+                3.2946496536780323
+              ]
+            },
+            "5": {
+              "dam": "Pong",
+              "horizon_days": 5,
+              "storage_bcm": 3.7019367730639785,
+              "capacity_bcm": 6.157,
+              "headroom_bcm": 2.4550632269360215,
+              "inflow_volume_bcm": 0.044025872839513515,
+              "absorption_bcm_per_day": 0.1115638448770253,
+              "hei": -0.48219207056709995,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.5996918177170873,
+                3.4981912142447453,
+                3.396235274524028,
+                3.2946496536780323,
+                3.188143421518367
+              ]
+            }
+          }
+        },
+        "icon_seamless": {
+          "qpf_mm_by_day": [
+            2.092815414791346,
+            1.935675629023526,
+            0.913656126399611,
+            0.0,
+            0.8789140298767063
+          ],
+          "inflow_bcm_by_day": [
+            0.007594475527825996,
+            0.0077298117411897516,
+            0.005117269846711187,
+            0.0024496827089387644,
+            0.0016506773157937994
+          ],
+          "horizons": {
+            "1": {
+              "dam": "Pong",
+              "horizon_days": 1,
+              "storage_bcm": 3.7019367730639785,
+              "capacity_bcm": 6.157,
+              "headroom_bcm": 2.4550632269360215,
+              "inflow_volume_bcm": 0.007594475527825996,
+              "absorption_bcm_per_day": 0.1115638448770253,
+              "hei": -0.4156297866307001,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.5979674037147795
+              ]
+            },
+            "2": {
+              "dam": "Pong",
+              "horizon_days": 2,
+              "storage_bcm": 3.7019367730639785,
+              "capacity_bcm": 6.157,
+              "headroom_bcm": 2.4550632269360215,
+              "inflow_volume_bcm": 0.015324287269015748,
+              "absorption_bcm_per_day": 0.1115638448770253,
+              "hei": -0.43249417401673806,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.5979674037147795,
+                3.494133370578944
+              ]
+            },
+            "3": {
+              "dam": "Pong",
+              "horizon_days": 3,
+              "storage_bcm": 3.7019367730639785,
+              "capacity_bcm": 6.157,
+              "headroom_bcm": 2.4550632269360215,
+              "inflow_volume_bcm": 0.020441557115726934,
+              "absorption_bcm_per_day": 0.1115638448770253,
+              "hei": -0.44978288199632455,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.5979674037147795,
+                3.494133370578944,
+                3.38768679554863
+              ]
+            },
+            "4": {
+              "dam": "Pong",
+              "horizon_days": 4,
+              "storage_bcm": 3.7019367730639785,
+              "capacity_bcm": 6.157,
+              "headroom_bcm": 2.4550632269360215,
+              "inflow_volume_bcm": 0.022891239824665698,
+              "absorption_bcm_per_day": 0.1115638448770253,
+              "hei": -0.46750485083960647,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.5979674037147795,
+                3.494133370578944,
+                3.38768679554863,
+                3.2785726333805436
+              ]
+            },
+            "5": {
+              "dam": "Pong",
+              "horizon_days": 5,
+              "storage_bcm": 3.7019367730639785,
+              "capacity_bcm": 6.157,
+              "headroom_bcm": 2.4550632269360215,
+              "inflow_volume_bcm": 0.024541917140459498,
+              "absorption_bcm_per_day": 0.1115638448770253,
+              "hei": -0.48535659155119193,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.5979674037147795,
+                3.494133370578944,
+                3.38768679554863,
+                3.2785726333805436,
+                3.1686594658193123
+              ]
+            }
+          }
+        },
+        "best_match": {
+          "qpf_mm_by_day": [
+            3.837225941189725,
+            2.8661770124569497,
+            4.180268696919591,
+            0.479804115829011,
+            1.046807433972062
+          ],
+          "inflow_bcm_by_day": [
+            0.009975317840800746,
+            0.01255510554301493,
+            0.011735787439951802,
+            0.009282463368157272,
+            0.003958593342394197
+          ],
+          "horizons": {
+            "1": {
+              "dam": "Pong",
+              "horizon_days": 1,
+              "storage_bcm": 3.7019367730639785,
+              "capacity_bcm": 6.157,
+              "headroom_bcm": 2.4550632269360215,
+              "inflow_volume_bcm": 0.009975317840800746,
+              "absorption_bcm_per_day": 0.1115638448770253,
+              "hei": -0.4152430979327994,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.600348246027754
+              ]
+            },
+            "2": {
+              "dam": "Pong",
+              "horizon_days": 2,
+              "storage_bcm": 3.7019367730639785,
+              "capacity_bcm": 6.157,
+              "headroom_bcm": 2.4550632269360215,
+              "inflow_volume_bcm": 0.022530423383815674,
+              "absorption_bcm_per_day": 0.1115638448770253,
+              "hei": -0.43132377672669425,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.600348246027754,
+                3.501339506693744
+              ]
+            },
+            "3": {
+              "dam": "Pong",
+              "horizon_days": 3,
+              "storage_bcm": 3.7019367730639785,
+              "capacity_bcm": 6.157,
+              "headroom_bcm": 2.4550632269360215,
+              "inflow_volume_bcm": 0.034266210823767476,
+              "absorption_bcm_per_day": 0.1115638448770253,
+              "hei": -0.44753752651345297,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.600348246027754,
+                3.501339506693744,
+                3.4015114492566707
+              ]
+            },
+            "4": {
+              "dam": "Pong",
+              "horizon_days": 4,
+              "storage_bcm": 3.7019367730639785,
+              "capacity_bcm": 6.157,
+              "headroom_bcm": 2.4550632269360215,
+              "inflow_volume_bcm": 0.04354867419192475,
+              "absorption_bcm_per_day": 0.1115638448770253,
+              "hei": -0.4641497372506412,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.600348246027754,
+                3.501339506693744,
+                3.4015114492566707,
+                3.299230067747803
+              ]
+            },
+            "5": {
+              "dam": "Pong",
+              "horizon_days": 5,
+              "storage_bcm": 3.7019367730639785,
+              "capacity_bcm": 6.157,
+              "headroom_bcm": 2.4550632269360215,
+              "inflow_volume_bcm": 0.04750726753431895,
+              "absorption_bcm_per_day": 0.1115638448770253,
+              "hei": -0.48162663371558045,
+              "forced_release_bcm": 0.0,
+              "day_of_exhaustion": null,
+              "release_by_day_cusecs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "storage_by_day_bcm": [
+                3.600348246027754,
+                3.501339506693744,
+                3.4015114492566707,
+                3.299230067747803,
+                3.191624816213172
+              ]
+            }
+          }
+        }
+      },
+      "ensemble": {
+        "1": {
+          "n_members": 51,
+          "p_exhaustion": 0.0,
+          "hei_q10": -0.4157082664710261,
+          "hei_q50": -0.41548135281816523,
+          "hei_q90": -0.4151675204391612,
+          "peak_release_q50_cusecs": 0.0,
+          "peak_release_q90_cusecs": 0.0,
+          "median_day_of_exhaustion": null,
+          "p_exhaustion_model_error": 0.0,
+          "peak_release_q50_model_error_cusecs": 0.0,
+          "peak_release_q90_model_error_cusecs": 0.0,
+          "n_error_draws": 200,
+          "error_sd_bcm_per_day": 0.029594760927673373,
+          "error_acf1": 0.2812921360994265,
+          "p_exhaustion_flood_scale": 0.0,
+          "peak_release_q50_flood_scale_cusecs": 0.0,
+          "peak_release_q90_flood_scale_cusecs": 0.0,
+          "flood_scale_log_sd": 0.13872781109658971
+        },
+        "2": {
+          "n_members": 51,
+          "p_exhaustion": 0.0,
+          "hei_q10": -0.4324541895392469,
+          "hei_q50": -0.43168203465039734,
+          "hei_q90": -0.43058672492625377,
+          "peak_release_q50_cusecs": 0.0,
+          "peak_release_q90_cusecs": 0.0,
+          "median_day_of_exhaustion": null,
+          "p_exhaustion_model_error": 0.0,
+          "peak_release_q50_model_error_cusecs": 0.0,
+          "peak_release_q90_model_error_cusecs": 0.0,
+          "n_error_draws": 200,
+          "error_sd_bcm_per_day": 0.029594760927673373,
+          "error_acf1": 0.2812921360994265,
+          "p_exhaustion_flood_scale": 0.0,
+          "peak_release_q50_flood_scale_cusecs": 0.0,
+          "peak_release_q90_flood_scale_cusecs": 0.0,
+          "flood_scale_log_sd": 0.13872781109658971
+        },
+        "3": {
+          "n_members": 51,
+          "p_exhaustion": 0.0,
+          "hei_q10": -0.4489911610911658,
+          "hei_q50": -0.44721469284204446,
+          "hei_q90": -0.4443475598500356,
+          "peak_release_q50_cusecs": 0.0,
+          "peak_release_q90_cusecs": 0.0,
+          "median_day_of_exhaustion": null,
+          "p_exhaustion_model_error": 0.0,
+          "peak_release_q50_model_error_cusecs": 0.0,
+          "peak_release_q90_model_error_cusecs": 0.0,
+          "n_error_draws": 200,
+          "error_sd_bcm_per_day": 0.029594760927673373,
+          "error_acf1": 0.2812921360994265,
+          "p_exhaustion_flood_scale": 0.0,
+          "peak_release_q50_flood_scale_cusecs": 0.0,
+          "peak_release_q90_flood_scale_cusecs": 0.0,
+          "flood_scale_log_sd": 0.13872781109658971
+        },
+        "4": {
+          "n_members": 51,
+          "p_exhaustion": 0.0,
+          "hei_q10": -0.46600807085410123,
+          "hei_q50": -0.46343077800010907,
+          "hei_q90": -0.4577887039569994,
+          "peak_release_q50_cusecs": 0.0,
+          "peak_release_q90_cusecs": 0.0,
+          "median_day_of_exhaustion": null,
+          "p_exhaustion_model_error": 0.0,
+          "peak_release_q50_model_error_cusecs": 0.0,
+          "peak_release_q90_model_error_cusecs": 0.0,
+          "n_error_draws": 200,
+          "error_sd_bcm_per_day": 0.029594760927673373,
+          "error_acf1": 0.2812921360994265,
+          "p_exhaustion_flood_scale": 0.0,
+          "peak_release_q50_flood_scale_cusecs": 0.0,
+          "peak_release_q90_flood_scale_cusecs": 0.0,
+          "flood_scale_log_sd": 0.13872781109658971
+        },
+        "5": {
+          "n_members": 51,
+          "p_exhaustion": 0.0,
+          "hei_q10": -0.4836787031278199,
+          "hei_q50": -0.4804673018067992,
+          "hei_q90": -0.4735642401010211,
+          "peak_release_q50_cusecs": 0.0,
+          "peak_release_q90_cusecs": 0.0,
+          "median_day_of_exhaustion": null,
+          "p_exhaustion_model_error": 0.0,
+          "peak_release_q50_model_error_cusecs": 0.0,
+          "peak_release_q90_model_error_cusecs": 0.0,
+          "n_error_draws": 200,
+          "error_sd_bcm_per_day": 0.029594760927673373,
+          "error_acf1": 0.2812921360994265,
+          "p_exhaustion_flood_scale": 0.0,
+          "peak_release_q50_flood_scale_cusecs": 0.0,
+          "peak_release_q90_flood_scale_cusecs": 0.0,
+          "flood_scale_log_sd": 0.13872781109658971
+        }
+      },
+      "cushion": {
+        "top_level_ft": 1400.0,
+        "capacity_bcm": 7.29,
+        "headroom_bcm": 3.5880632269360215,
+        "deterministic": {
+          "1": {
+            "dam": "Pong",
+            "horizon_days": 1,
+            "storage_bcm": 3.7019367730639785,
+            "capacity_bcm": 7.29,
+            "headroom_bcm": 3.5880632269360215,
+            "inflow_volume_bcm": 0.009318889530133804,
+            "absorption_bcm_per_day": 0.1115638448770253,
+            "hei": -0.5062151141677521,
+            "forced_release_bcm": 0.0,
+            "day_of_exhaustion": null,
+            "release_by_day_cusecs": [
+              0.0
+            ],
+            "storage_by_day_bcm": [
+              3.5996918177170873
+            ]
+          },
+          "2": {
+            "dam": "Pong",
+            "horizon_days": 2,
+            "storage_bcm": 3.7019367730639785,
+            "capacity_bcm": 7.29,
+            "headroom_bcm": 3.5880632269360215,
+            "inflow_volume_bcm": 0.01938213093481677,
+            "absorption_bcm_per_day": 0.1115638448770253,
+            "hei": -0.5201383793902957,
+            "forced_release_bcm": 0.0,
+            "day_of_exhaustion": null,
+            "release_by_day_cusecs": [
+              0.0,
+              0.0
+            ],
+            "storage_by_day_bcm": [
+              3.5996918177170873,
+              3.4981912142447453
+            ]
+          },
+          "3": {
+            "dam": "Pong",
+            "horizon_days": 3,
+            "storage_bcm": 3.7019367730639785,
+            "capacity_bcm": 7.29,
+            "headroom_bcm": 3.5880632269360215,
+            "inflow_volume_bcm": 0.028990036091124258,
+            "absorption_bcm_per_day": 0.1115638448770253,
+            "hei": -0.5341241050035629,
+            "forced_release_bcm": 0.0,
+            "day_of_exhaustion": null,
+            "release_by_day_cusecs": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "storage_by_day_bcm": [
+              3.5996918177170873,
+              3.4981912142447453,
+              3.396235274524028
+            ]
+          },
+          "4": {
+            "dam": "Pong",
+            "horizon_days": 4,
+            "storage_bcm": 3.7019367730639785,
+            "capacity_bcm": 7.29,
+            "headroom_bcm": 3.5880632269360215,
+            "inflow_volume_bcm": 0.038968260122153806,
+            "absorption_bcm_per_day": 0.1115638448770253,
+            "hei": -0.5480590324172797,
+            "forced_release_bcm": 0.0,
+            "day_of_exhaustion": null,
+            "release_by_day_cusecs": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "storage_by_day_bcm": [
+              3.5996918177170873,
+              3.4981912142447453,
+              3.396235274524028,
+              3.2946496536780323
+            ]
+          },
+          "5": {
+            "dam": "Pong",
+            "horizon_days": 5,
+            "storage_bcm": 3.7019367730639785,
+            "capacity_bcm": 7.29,
+            "headroom_bcm": 3.5880632269360215,
+            "inflow_volume_bcm": 0.044025872839513515,
+            "absorption_bcm_per_day": 0.1115638448770253,
+            "hei": -0.5626689408068086,
+            "forced_release_bcm": 0.0,
+            "day_of_exhaustion": null,
+            "release_by_day_cusecs": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "storage_by_day_bcm": [
+              3.5996918177170873,
+              3.4981912142447453,
+              3.396235274524028,
+              3.2946496536780323,
+              3.188143421518367
+            ]
+          }
+        },
+        "ensemble": {
+          "1": {
+            "n_members": 51,
+            "p_exhaustion": 0.0,
+            "hei_q10": -0.5065179419289585,
+            "hei_q50": -0.5063262948287303,
+            "hei_q90": -0.5060612377700845,
+            "peak_release_q50_cusecs": 0.0,
+            "peak_release_q90_cusecs": 0.0,
+            "median_day_of_exhaustion": null,
+            "p_exhaustion_model_error": 0.0,
+            "peak_release_q50_model_error_cusecs": 0.0,
+            "peak_release_q90_model_error_cusecs": 0.0,
+            "n_error_draws": 200,
+            "error_sd_bcm_per_day": 0.029594760927673373,
+            "error_acf1": 0.2812921360994265,
+            "p_exhaustion_flood_scale": 0.0,
+            "peak_release_q50_flood_scale_cusecs": 0.0,
+            "peak_release_q90_flood_scale_cusecs": 0.0,
+            "flood_scale_log_sd": 0.13872781109658971
+          },
+          "2": {
+            "n_members": 51,
+            "p_exhaustion": 0.0,
+            "hei_q10": -0.5206612407398001,
+            "hei_q50": -0.5200090929139227,
+            "hei_q90": -0.5190840144541762,
+            "peak_release_q50_cusecs": 0.0,
+            "peak_release_q90_cusecs": 0.0,
+            "median_day_of_exhaustion": null,
+            "p_exhaustion_model_error": 0.0,
+            "peak_release_q50_model_error_cusecs": 0.0,
+            "peak_release_q90_model_error_cusecs": 0.0,
+            "n_error_draws": 200,
+            "error_sd_bcm_per_day": 0.029594760927673373,
+            "error_acf1": 0.2812921360994265,
+            "p_exhaustion_flood_scale": 0.0,
+            "peak_release_q50_flood_scale_cusecs": 0.0,
+            "peak_release_q90_flood_scale_cusecs": 0.0,
+            "flood_scale_log_sd": 0.13872781109658971
+          },
+          "3": {
+            "n_members": 51,
+            "p_exhaustion": 0.0,
+            "hei_q10": -0.534628062940783,
+            "hei_q50": -0.5331276905114496,
+            "hei_q90": -0.5307061626881576,
+            "peak_release_q50_cusecs": 0.0,
+            "peak_release_q90_cusecs": 0.0,
+            "median_day_of_exhaustion": null,
+            "p_exhaustion_model_error": 0.0,
+            "peak_release_q50_model_error_cusecs": 0.0,
+            "peak_release_q90_model_error_cusecs": 0.0,
+            "n_error_draws": 200,
+            "error_sd_bcm_per_day": 0.029594760927673373,
+            "error_acf1": 0.2812921360994265,
+            "p_exhaustion_flood_scale": 0.0,
+            "peak_release_q50_flood_scale_cusecs": 0.0,
+            "peak_release_q90_flood_scale_cusecs": 0.0,
+            "flood_scale_log_sd": 0.13872781109658971
+          },
+          "4": {
+            "n_members": 51,
+            "p_exhaustion": 0.0,
+            "hei_q10": -0.5490002321328807,
+            "hei_q50": -0.5468234979625064,
+            "hei_q90": -0.5420583059346016,
+            "peak_release_q50_cusecs": 0.0,
+            "peak_release_q90_cusecs": 0.0,
+            "median_day_of_exhaustion": null,
+            "p_exhaustion_model_error": 0.0,
+            "peak_release_q50_model_error_cusecs": 0.0,
+            "peak_release_q90_model_error_cusecs": 0.0,
+            "n_error_draws": 200,
+            "error_sd_bcm_per_day": 0.029594760927673373,
+            "error_acf1": 0.2812921360994265,
+            "p_exhaustion_flood_scale": 0.0,
+            "peak_release_q50_flood_scale_cusecs": 0.0,
+            "peak_release_q90_flood_scale_cusecs": 0.0,
+            "flood_scale_log_sd": 0.13872781109658971
+          },
+          "5": {
+            "n_members": 51,
+            "p_exhaustion": 0.0,
+            "hei_q10": -0.5639245233412877,
+            "hei_q50": -0.561212232815427,
+            "hei_q90": -0.5553820337862808,
+            "peak_release_q50_cusecs": 0.0,
+            "peak_release_q90_cusecs": 0.0,
+            "median_day_of_exhaustion": null,
+            "p_exhaustion_model_error": 0.0,
+            "peak_release_q50_model_error_cusecs": 0.0,
+            "peak_release_q90_model_error_cusecs": 0.0,
+            "n_error_draws": 200,
+            "error_sd_bcm_per_day": 0.029594760927673373,
+            "error_acf1": 0.2812921360994265,
+            "p_exhaustion_flood_scale": 0.0,
+            "peak_release_q50_flood_scale_cusecs": 0.0,
+            "peak_release_q90_flood_scale_cusecs": 0.0,
+            "flood_scale_log_sd": 0.13872781109658971
+          }
+        }
+      },
+      "forced_release_median_cusecs_by_day": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "reaches": [
+    {
+      "station": "Dhilwan",
+      "river": "Beas",
+      "peak_cusecs": 2774.5846362367624,
+      "peak_date": "2027-01-05",
+      "peak_class": null,
+      "by_day": [
+        {
+          "date": "2027-01-02",
+          "cusecs": 172.28604001966002,
+          "class": null
+        },
+        {
+          "date": "2027-01-03",
+          "cusecs": 2510.6301667339476,
+          "class": null
+        },
+        {
+          "date": "2027-01-04",
+          "cusecs": 2679.182027153738,
+          "class": null
+        },
+        {
+          "date": "2027-01-05",
+          "cusecs": 2774.5846362367624,
+          "class": null
+        },
+        {
+          "date": "2027-01-06",
+          "cusecs": 2716.4628685385537,
+          "class": null
+        },
+        {
+          "date": "2027-01-07",
+          "cusecs": 2416.0,
+          "class": null
+        },
+        {
+          "date": "2027-01-08",
+          "cusecs": 2416.0,
+          "class": null
+        }
+      ]
+    },
+    {
+      "station": "Ferozepur Head Works",
+      "river": "Sutlej",
+      "peak_cusecs": 3382.112523973322,
+      "peak_date": "2027-01-06",
+      "peak_class": null,
+      "by_day": [
+        {
+          "date": "2027-01-02",
+          "cusecs": 313.7863475346943,
+          "class": null
+        },
+        {
+          "date": "2027-01-03",
+          "cusecs": 313.7863475346943,
+          "class": null
+        },
+        {
+          "date": "2027-01-04",
+          "cusecs": 422.9096828296268,
+          "class": null
+        },
+        {
+          "date": "2027-01-05",
+          "cusecs": 3014.722550028272,
+          "class": null
+        },
+        {
+          "date": "2027-01-06",
+          "cusecs": 3382.112523973322,
+          "class": null
+        },
+        {
+          "date": "2027-01-07",
+          "cusecs": 3382.112523973322,
+          "class": null
+        },
+        {
+          "date": "2027-01-08",
+          "cusecs": 2416.0,
+          "class": null
+        },
+        {
+          "date": "2027-01-09",
+          "cusecs": 2416.0,
+          "class": null
+        },
+        {
+          "date": "2027-01-10",
+          "cusecs": 2416.0,
+          "class": null
+        }
+      ]
+    },
+    {
+      "station": "Harike Head Works",
+      "river": "Sutlej+Beas",
+      "peak_cusecs": 3382.112523973322,
+      "peak_date": "2027-01-06",
+      "peak_class": null,
+      "by_day": [
+        {
+          "date": "2027-01-02",
+          "cusecs": 313.7863475346943,
+          "class": null
+        },
+        {
+          "date": "2027-01-03",
+          "cusecs": 97.07823046668247,
+          "class": null
+        },
+        {
+          "date": "2027-01-04",
+          "cusecs": 422.9096828296268,
+          "class": null
+        },
+        {
+          "date": "2027-01-05",
+          "cusecs": 3014.722550028272,
+          "class": null
+        },
+        {
+          "date": "2027-01-06",
+          "cusecs": 3382.112523973322,
+          "class": null
+        },
+        {
+          "date": "2027-01-07",
+          "cusecs": 2416.0,
+          "class": null
+        },
+        {
+          "date": "2027-01-08",
+          "cusecs": 2416.0,
+          "class": null
+        },
+        {
+          "date": "2027-01-09",
+          "cusecs": 2416.0,
+          "class": null
+        }
+      ]
+    },
+    {
+      "station": "Naushera Mirthal",
+      "river": "Beas",
+      "peak_cusecs": 2416.0,
+      "peak_date": "2027-01-02",
+      "peak_class": null,
+      "by_day": [
+        {
+          "date": "2027-01-02",
+          "cusecs": 2416.0,
+          "class": null
+        },
+        {
+          "date": "2027-01-03",
+          "cusecs": 2416.0,
+          "class": null
+        },
+        {
+          "date": "2027-01-04",
+          "cusecs": 2416.0,
+          "class": null
+        },
+        {
+          "date": "2027-01-05",
+          "cusecs": 2416.0,
+          "class": null
+        },
+        {
+          "date": "2027-01-06",
+          "cusecs": 2416.0,
+          "class": null
+        },
+        {
+          "date": "2027-01-07",
+          "cusecs": 2416.0,
+          "class": null
+        }
+      ]
+    },
+    {
+      "station": "Railway Bridge Phillaur",
+      "river": "Sutlej",
+      "peak_cusecs": 188.2001858106146,
+      "peak_date": "2027-01-06",
+      "peak_class": null,
+      "by_day": [
+        {
+          "date": "2027-01-02",
+          "cusecs": 70.71144855077698,
+          "class": null
+        },
+        {
+          "date": "2027-01-03",
+          "cusecs": 2.4480637327348234,
+          "class": null
+        },
+        {
+          "date": "2027-01-04",
+          "cusecs": 95.68139248796128,
+          "class": null
+        },
+        {
+          "date": "2027-01-05",
+          "cusecs": 147.61077154960935,
+          "class": null
+        },
+        {
+          "date": "2027-01-06",
+          "cusecs": 188.2001858106146,
+          "class": null
+        },
+        {
+          "date": "2027-01-07",
+          "cusecs": 0.0,
+          "class": null
+        },
+        {
+          "date": "2027-01-08",
+          "cusecs": 0.0,
+          "class": null
+        }
+      ]
+    },
+    {
+      "station": "Ropar Head Works",
+      "river": "Sutlej",
+      "peak_cusecs": 188.2001858106146,
+      "peak_date": "2027-01-06",
+      "peak_class": null,
+      "by_day": [
+        {
+          "date": "2027-01-02",
+          "cusecs": 70.71144855077698,
+          "class": null
+        },
+        {
+          "date": "2027-01-03",
+          "cusecs": 2.4480637327348234,
+          "class": null
+        },
+        {
+          "date": "2027-01-04",
+          "cusecs": 95.68139248796128,
+          "class": null
+        },
+        {
+          "date": "2027-01-05",
+          "cusecs": 147.61077154960935,
+          "class": null
+        },
+        {
+          "date": "2027-01-06",
+          "cusecs": 188.2001858106146,
+          "class": null
+        },
+        {
+          "date": "2027-01-07",
+          "cusecs": 0.0,
+          "class": null
+        }
+      ]
+    }
+  ],
+  "ghaggar": {
+    "Ghaggar Bhankarpur": {
+      "qpf_3day_mm": {
+        "gfs_seamless": 0.0,
+        "ecmwf_ifs025": 0.04821717898350844,
+        "ecmwf_aifs025_single": 0.597410277594496,
+        "icon_seamless": 0.001054567935311767,
+        "best_match": 0.07944518912460274
+      },
+      "recent_rain_mm": [
+        0.0903486858350597,
+        0.00023328221865224152,
+        2.1195713490984756,
+        0.8825111018651614,
+        0.08916352211916571,
+        0.0
+      ],
+      "qpf_3day_percentile": {
+        "gfs_seamless": 0.0,
+        "ecmwf_ifs025": 12.05548549810845,
+        "ecmwf_aifs025_single": 18.80201765447667,
+        "icon_seamless": 10.491803278688524,
+        "best_match": 12.849936948297605
+      }
+    },
+    "Ghaggar Khanauri": {
+      "qpf_3day_mm": {
+        "gfs_seamless": 0.0,
+        "ecmwf_ifs025": 0.03147409915355276,
+        "ecmwf_aifs025_single": 0.478942870967005,
+        "icon_seamless": 0.0003309489150268785,
+        "best_match": 0.10775877336496077
+      },
+      "recent_rain_mm": [
+        0.23048051218622156,
+        0.020084494734870582,
+        3.345721847417121,
+        0.7286491186650583,
+        0.3297293019791165,
+        0.0
+      ],
+      "qpf_3day_percentile": {
+        "gfs_seamless": 0.0,
+        "ecmwf_ifs025": 10.794451450189154,
+        "ecmwf_aifs025_single": 16.80958385876419,
+        "icon_seamless": 9.306431273644389,
+        "best_match": 12.597730138713745
+      }
+    }
+  },
+  "local_inflow": {
+    "Sutlej local": {
+      "model": "ecmwf_aifs025_single",
+      "transfer_dam": "Pong",
+      "area_km2": 3967.883,
+      "stations": [
+        "Ropar Head Works",
+        "Railway Bridge Phillaur",
+        "Harike Head Works"
+      ],
+      "qpf_mm_by_day": [
+        0.00885545264313489,
+        0.005487409785016343,
+        0.792196896934713,
+        0.18715713139727155,
+        1.148981509787461
+      ],
+      "recent_rain_mm": [
+        2.3870686348725276,
+        0.32765862989295175,
+        11.146416423358135,
+        2.065629198701938,
+        0.0,
+        0.0
+      ],
+      "cusecs_by_day": [
+        70.71144855077698,
+        2.4480637327348234,
+        95.68139248796128,
+        147.61077154960935,
+        188.2001858106146
+      ]
+    },
+    "Beas local": {
+      "model": "ecmwf_aifs025_single",
+      "transfer_dam": "Pong",
+      "area_km2": 3506.486,
+      "stations": [
+        "Dhilwan",
+        "Harike Head Works"
+      ],
+      "qpf_mm_by_day": [
+        0.27793711425056306,
+        0.2642482530944084,
+        2.0050698334457917,
+        0.529336834654409,
+        1.5174328373191843
+      ],
+      "recent_rain_mm": [
+        3.849708890757213,
+        11.69419992924643,
+        23.741396181547987,
+        3.1686434500912877,
+        0.015262652880818385,
+        0.0
+      ],
+      "cusecs_by_day": [
+        172.28604001966002,
+        94.63016673394765,
+        263.18202715373803,
+        358.58463623676226,
+        300.46286853855355
+      ]
+    },
+    "Harike local": {
+      "model": "ecmwf_aifs025_single",
+      "transfer_dam": "Pong",
+      "area_km2": 9894.569999999998,
+      "stations": [
+        "Harike Head Works"
+      ],
+      "qpf_mm_by_day": [
+        0.0,
+        0.0,
+        0.21967859138901447,
+        0.023144057801400164,
+        1.5650986248012801
+      ],
+      "recent_rain_mm": [
+        2.8458893073803164,
+        4.91651458960059,
+        12.774334159156046,
+        0.7921075366185055,
+        0.0,
+        0.0
+      ],
+      "cusecs_by_day": [
+        70.78885896425729,
+        0.0,
+        64.04626318792747,
+        92.52714224190036,
+        477.44946962415383
+      ]
+    }
+  },
+  "flood_scale_log_sd": 0.13872781109658971,
+  "attribution": [
+    "Weather data by Open-Meteo.com",
+    "HydroBASINS (Lehner & Grill 2013)",
+    "BBMB reservoir bulletin",
+    "CWC daily reservoir data (data.gov.in)",
+    "IMD gridded rainfall (Pai et al. 2014)",
+    "Punjab WRD Flood Preparedness Guidebook 2026"
+  ],
+  "weather": {
+    "Beas local": {
+      "level": "quiet",
+      "watch_days": 3,
+      "heavy_mm": 30.0,
+      "primary_model": "ecmwf_aifs025_single",
+      "observed": {
+        "days": [
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31"
+        ],
+        "rain_mm": [
+          3.849708890757213,
+          11.69419992924643,
+          23.741396181547987,
+          3.1686434500912877,
+          0.015262652880818385,
+          0.0
+        ],
+        "sources": [
+          "imd_rt",
+          "imd_rt",
+          "imd_rt",
+          "imd_rt",
+          "imd_rt",
+          "imd_rt"
+        ],
+        "total_mm": 42.46921110452374
+      },
+      "forecast": {
+        "dates": [
+          "2027-01-02",
+          "2027-01-03",
+          "2027-01-04",
+          "2027-01-05",
+          "2027-01-06"
+        ],
+        "by_model_mm": {
+          "best_match": [
+            0.06507529190192117,
+            0.1782241537539291,
+            0.9097480212383564,
+            0.16404021005644967,
+            0.2812474368926612
+          ],
+          "ecmwf_aifs025_single": [
+            0.27793711425056306,
+            0.2642482530944084,
+            2.0050698334457917,
+            0.529336834654409,
+            1.5174328373191843
+          ],
+          "ecmwf_ifs025": [
+            0.2858625986243778,
+            0.32485553913519116,
+            0.6771397347658025,
+            -0.007494939378055409,
+            0.0
+          ],
+          "gfs_seamless": [
+            0.01756071462997428,
+            0.12679166550215798,
+            0.0024545941435385734,
+            0.0,
+            0.02733939334136797
+          ],
+          "icon_seamless": [
+            0.12777367427105085,
+            0.7314318380281569,
+            1.4361287910460783,
+            0.0,
+            1.3679299161610796
+          ]
+        },
+        "three_day_mm": {
+          "best_match": 1.1530474668942068,
+          "ecmwf_aifs025_single": 2.5472552007907634,
+          "ecmwf_ifs025": 1.2878578725253713,
+          "gfs_seamless": 0.14680697427567083,
+          "icon_seamless": 2.295334303345286
+        },
+        "three_day_percentile": {
+          "best_match": 18.78940731399748,
+          "ecmwf_aifs025_single": 24.91803278688525,
+          "ecmwf_ifs025": 19.52080706179067,
+          "gfs_seamless": 10.882723833543507,
+          "icon_seamless": 23.82093316519546
+        },
+        "heavy_day_by_model": {
+          "best_match": false,
+          "ecmwf_aifs025_single": false,
+          "ecmwf_ifs025": false,
+          "gfs_seamless": false,
+          "icon_seamless": false
+        },
+        "models_with_heavy_day": 0.0
+      },
+      "record_n_days": 7930,
+      "level_basis": {
+        "three_day_percentile": 24.91803278688525,
+        "member_share_with_heavy_day": null,
+        "models_with_heavy_day": 0.0
+      }
+    },
+    "Bhakra": {
+      "level": "quiet",
+      "watch_days": 3,
+      "heavy_mm": 30.0,
+      "primary_model": "ecmwf_aifs025_single",
+      "observed": {
+        "days": [
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31"
+        ],
+        "rain_mm": [
+          1.0118997891256198,
+          0.013703388795396692,
+          3.970085579446142,
+          11.175644717685701,
+          7.649742150949913,
+          0.2259404136395802
+        ],
+        "sources": [
+          "imd_rt",
+          "imd_rt",
+          "imd_rt",
+          "imd_rt",
+          "imd_rt",
+          "imd_rt"
+        ],
+        "total_mm": 24.04701603964235
+      },
+      "forecast": {
+        "dates": [
+          "2027-01-02",
+          "2027-01-03",
+          "2027-01-04",
+          "2027-01-05",
+          "2027-01-06"
+        ],
+        "by_model_mm": {
+          "best_match": [
+            5.2460973220859195,
+            1.5893954451662404,
+            1.777687079545962,
+            0.37452142509433406,
+            1.998362731192348
+          ],
+          "ecmwf_aifs025_single": [
+            4.2627575873236125,
+            1.757819677044254,
+            1.8156904438963704,
+            0.650701696890404,
+            0.6796958421350558
+          ],
+          "ecmwf_ifs025": [
+            4.624378960144245,
+            2.3146366904083036,
+            1.9467411188761095,
+            0.497746924723116,
+            1.4049996085391951
+          ],
+          "gfs_seamless": [
+            7.418094102519728,
+            1.6902986191894525,
+            0.10453219618594911,
+            0.0,
+            1.69486234961025
+          ],
+          "icon_seamless": [
+            6.649268833893579,
+            0.7750488937845539,
+            0.534628475359726,
+            0.0,
+            1.056461748612139
+          ]
+        },
+        "three_day_mm": {
+          "best_match": 8.613179846798122,
+          "ecmwf_aifs025_single": 7.836267708264237,
+          "ecmwf_ifs025": 8.885756769428658,
+          "gfs_seamless": 9.21292491789513,
+          "icon_seamless": 7.9589462030378595
+        },
+        "three_day_percentile": {
+          "best_match": 46.77175283732661,
+          "ecmwf_aifs025_single": 43.36696090794451,
+          "ecmwf_ifs025": 47.59142496847415,
+          "gfs_seamless": 48.83984867591425,
+          "icon_seamless": 43.9344262295082
+        },
+        "heavy_day_by_model": {
+          "best_match": false,
+          "ecmwf_aifs025_single": false,
+          "ecmwf_ifs025": false,
+          "gfs_seamless": false,
+          "icon_seamless": false
+        },
+        "models_with_heavy_day": 0.0
+      },
+      "record_n_days": 7930,
+      "ensemble": {
+        "n_members": 51,
+        "three_day_q10_mm": 6.7510007597483765,
+        "three_day_q50_mm": 10.178332743392653,
+        "three_day_q90_mm": 14.350805611587743,
+        "three_day_q50_percentile": 52.585119798234544,
+        "p_heavy_day": 0.0,
+        "daily_q50_mm": [
+          4.201998387033983,
+          3.669729859438596,
+          2.4830254171600052,
+          0.4237680988516751,
+          1.5052559348233487
+        ],
+        "daily_q90_mm": [
+          5.852352543585001,
+          5.321350559575465,
+          6.6252903825979175,
+          1.5487397465701778,
+          2.4833344790564995
+        ]
+      },
+      "level_basis": {
+        "three_day_percentile": 52.585119798234544,
+        "member_share_with_heavy_day": 0.0,
+        "models_with_heavy_day": 0.0
+      },
+      "temperature": {
+        "model": "ecmwf_aifs025_single",
+        "t2m_max_c": [
+          -7.106350860594659,
+          -5.732709265494932,
+          -7.475996551108033,
+          -8.176183066558396,
+          -7.520837363581152
+        ],
+        "t2m_mean_c": [
+          -9.313782013274583,
+          -8.491469876906638,
+          -10.259786980110652,
+          -11.263208875450923,
+          -10.220094228516928
+        ],
+        "snowfall_cm": [
+          2.7301485944072863,
+          1.1569729013246677,
+          0.9327478425308255,
+          0.27665533519932906,
+          0.3737870714062163
+        ],
+        "snow_share": [
+          0.9149505215410235,
+          0.9402662013904629,
+          0.7338789067159022,
+          0.6073780187085929,
+          0.7856183567387583
+        ],
+        "snow_share_3day": 0.8786743743871985
+      }
+    },
+    "Ghaggar Bhankarpur": {
+      "level": "quiet",
+      "watch_days": 3,
+      "heavy_mm": 30.0,
+      "primary_model": "ecmwf_aifs025_single",
+      "observed": {
+        "days": [
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31"
+        ],
+        "rain_mm": [
+          0.0903486858350597,
+          0.00023328221865224152,
+          2.1195713490984756,
+          0.8825111018651614,
+          0.08916352211916571,
+          0.0
+        ],
+        "sources": [
+          "imd_rt",
+          "imd_rt",
+          "imd_rt",
+          "imd_rt",
+          "imd_rt",
+          "imd_rt"
+        ],
+        "total_mm": 3.1818279411365147
+      },
+      "forecast": {
+        "dates": [
+          "2027-01-02",
+          "2027-01-03",
+          "2027-01-04",
+          "2027-01-05",
+          "2027-01-06"
+        ],
+        "by_model_mm": {
+          "best_match": [
+            0.0,
+            0.0,
+            0.07944518912460274,
+            0.031228010141094314,
+            2.0333758084611206
+          ],
+          "ecmwf_aifs025_single": [
+            0.001054567935311767,
+            0.0,
+            0.5963557096591843,
+            0.11329539245694668,
+            1.7801610588784675
+          ],
+          "ecmwf_ifs025": [
+            0.028396482000691958,
+            0.0,
+            0.01982069698281648,
+            0.03900020229252255,
+            0.7356669603374315
+          ],
+          "gfs_seamless": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "icon_seamless": [
+            0.001054567935311767,
+            0.0,
+            0.0,
+            0.0,
+            0.7504051994850048
+          ]
+        },
+        "three_day_mm": {
+          "best_match": 0.07944518912460274,
+          "ecmwf_aifs025_single": 0.597410277594496,
+          "ecmwf_ifs025": 0.04821717898350844,
+          "gfs_seamless": 0.0,
+          "icon_seamless": 0.001054567935311767
+        },
+        "three_day_percentile": {
+          "best_match": 12.849936948297605,
+          "ecmwf_aifs025_single": 18.80201765447667,
+          "ecmwf_ifs025": 12.05548549810845,
+          "gfs_seamless": 0.0,
+          "icon_seamless": 10.491803278688524
+        },
+        "heavy_day_by_model": {
+          "best_match": false,
+          "ecmwf_aifs025_single": false,
+          "ecmwf_ifs025": false,
+          "gfs_seamless": false,
+          "icon_seamless": false
+        },
+        "models_with_heavy_day": 0.0
+      },
+      "record_n_days": 7930,
+      "level_basis": {
+        "three_day_percentile": 18.80201765447667,
+        "member_share_with_heavy_day": null,
+        "models_with_heavy_day": 0.0
+      }
+    },
+    "Ghaggar Khanauri": {
+      "level": "quiet",
+      "watch_days": 3,
+      "heavy_mm": 30.0,
+      "primary_model": "ecmwf_aifs025_single",
+      "observed": {
+        "days": [
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31"
+        ],
+        "rain_mm": [
+          0.23048051218622156,
+          0.020084494734870582,
+          3.345721847417121,
+          0.7286491186650583,
+          0.3297293019791165,
+          0.0
+        ],
+        "sources": [
+          "imd_rt",
+          "imd_rt",
+          "imd_rt",
+          "imd_rt",
+          "imd_rt",
+          "imd_rt"
+        ],
+        "total_mm": 4.6546652749823885
+      },
+      "forecast": {
+        "dates": [
+          "2027-01-02",
+          "2027-01-03",
+          "2027-01-04",
+          "2027-01-05",
+          "2027-01-06"
+        ],
+        "by_model_mm": {
+          "best_match": [
+            0.0,
+            0.0,
+            0.10775877336496077,
+            0.035214406304760755,
+            2.16243459857908
+          ],
+          "ecmwf_aifs025_single": [
+            0.0003309489150268785,
+            0.0,
+            0.4786119220519781,
+            0.05171317088278458,
+            2.052965546722802
+          ],
+          "ecmwf_ifs025": [
+            0.008941479652545171,
+            0.0,
+            0.02253261950100759,
+            0.04788612165309517,
+            0.7504116837189213
+          ],
+          "gfs_seamless": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.016674592313714418
+          ],
+          "icon_seamless": [
+            0.0003309489150268785,
+            0.0,
+            0.0,
+            0.0,
+            0.9501849202278432
+          ]
+        },
+        "three_day_mm": {
+          "best_match": 0.10775877336496077,
+          "ecmwf_aifs025_single": 0.478942870967005,
+          "ecmwf_ifs025": 0.03147409915355276,
+          "gfs_seamless": 0.0,
+          "icon_seamless": 0.0003309489150268785
+        },
+        "three_day_percentile": {
+          "best_match": 12.597730138713745,
+          "ecmwf_aifs025_single": 16.80958385876419,
+          "ecmwf_ifs025": 10.794451450189154,
+          "gfs_seamless": 0.0,
+          "icon_seamless": 9.306431273644389
+        },
+        "heavy_day_by_model": {
+          "best_match": false,
+          "ecmwf_aifs025_single": false,
+          "ecmwf_ifs025": false,
+          "gfs_seamless": false,
+          "icon_seamless": false
+        },
+        "models_with_heavy_day": 0.0
+      },
+      "record_n_days": 7930,
+      "level_basis": {
+        "three_day_percentile": 16.80958385876419,
+        "member_share_with_heavy_day": null,
+        "models_with_heavy_day": 0.0
+      }
+    },
+    "Harike local": {
+      "level": "quiet",
+      "watch_days": 3,
+      "heavy_mm": 30.0,
+      "primary_model": "ecmwf_aifs025_single",
+      "observed": {
+        "days": [
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31"
+        ],
+        "rain_mm": [
+          2.8458893073803164,
+          4.91651458960059,
+          12.774334159156046,
+          0.7921075366185055,
+          0.0,
+          0.0
+        ],
+        "sources": [
+          "imd_rt",
+          "imd_rt",
+          "imd_rt",
+          "imd_rt",
+          "imd_rt",
+          "imd_rt"
+        ],
+        "total_mm": 21.328845592755457
+      },
+      "forecast": {
+        "dates": [
+          "2027-01-02",
+          "2027-01-03",
+          "2027-01-04",
+          "2027-01-05",
+          "2027-01-06"
+        ],
+        "by_model_mm": {
+          "best_match": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.3020327108707102
+          ],
+          "ecmwf_aifs025_single": [
+            0.0,
+            0.0,
+            0.21967859138901447,
+            0.023144057801400164,
+            1.5650986248012801
+          ],
+          "ecmwf_ifs025": [
+            0.0,
+            0.0,
+            0.004959427241406147,
+            0.0,
+            0.23100173125259618
+          ],
+          "gfs_seamless": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.019010932258804583
+          ],
+          "icon_seamless": [
+            0.00819701108789973,
+            0.0,
+            0.0,
+            0.0,
+            2.2934954727694086
+          ]
+        },
+        "three_day_mm": {
+          "best_match": 0.0,
+          "ecmwf_aifs025_single": 0.21967859138901447,
+          "ecmwf_ifs025": 0.004959427241406147,
+          "gfs_seamless": 0.0,
+          "icon_seamless": 0.00819701108789973
+        },
+        "three_day_percentile": {
+          "best_match": 0.0,
+          "ecmwf_aifs025_single": 13.883984867591426,
+          "ecmwf_ifs025": 8.638083228247162,
+          "gfs_seamless": 0.0,
+          "icon_seamless": 8.638083228247162
+        },
+        "heavy_day_by_model": {
+          "best_match": false,
+          "ecmwf_aifs025_single": false,
+          "ecmwf_ifs025": false,
+          "gfs_seamless": false,
+          "icon_seamless": false
+        },
+        "models_with_heavy_day": 0.0
+      },
+      "record_n_days": 7930,
+      "level_basis": {
+        "three_day_percentile": 13.883984867591426,
+        "member_share_with_heavy_day": null,
+        "models_with_heavy_day": 0.0
+      }
+    },
+    "Pong": {
+      "level": "quiet",
+      "watch_days": 3,
+      "heavy_mm": 30.0,
+      "primary_model": "ecmwf_aifs025_single",
+      "observed": {
+        "days": [
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31"
+        ],
+        "rain_mm": [
+          4.617053405649279,
+          0.3101504924991956,
+          10.662732634739418,
+          10.817042018724516,
+          3.2226712259722334,
+          0.051120182363757934
+        ],
+        "sources": [
+          "imd_rt",
+          "imd_rt",
+          "imd_rt",
+          "imd_rt",
+          "imd_rt",
+          "imd_rt"
+        ],
+        "total_mm": 29.6807699599484
+      },
+      "forecast": {
+        "dates": [
+          "2027-01-02",
+          "2027-01-03",
+          "2027-01-04",
+          "2027-01-05",
+          "2027-01-06"
+        ],
+        "by_model_mm": {
+          "best_match": [
+            3.837225941189725,
+            2.8661770124569497,
+            4.180268696919591,
+            0.479804115829011,
+            1.046807433972062
+          ],
+          "ecmwf_aifs025_single": [
+            3.3562699162093903,
+            1.8002506994160998,
+            4.2459372564381,
+            1.5259999543902896,
+            0.8514632247516707
+          ],
+          "ecmwf_ifs025": [
+            3.7989472223063445,
+            2.8744298547961353,
+            4.423674849112153,
+            0.7895380125033664,
+            0.6053535386791971
+          ],
+          "gfs_seamless": [
+            4.593558794398981,
+            2.123309047507205,
+            0.20100937514184286,
+            0.0,
+            0.23019632633586037
+          ],
+          "icon_seamless": [
+            2.092815414791346,
+            1.935675629023526,
+            0.913656126399611,
+            0.0,
+            0.8789140298767063
+          ]
+        },
+        "three_day_mm": {
+          "best_match": 10.883671650566267,
+          "ecmwf_aifs025_single": 9.40245787206359,
+          "ecmwf_ifs025": 11.097051926214633,
+          "gfs_seamless": 6.917877217048029,
+          "icon_seamless": 4.942147170214484
+        },
+        "three_day_percentile": {
+          "best_match": 37.3266078184111,
+          "ecmwf_aifs025_single": 34.060529634300124,
+          "ecmwf_ifs025": 37.81841109709962,
+          "gfs_seamless": 27.55359394703657,
+          "icon_seamless": 21.916771752837327
+        },
+        "heavy_day_by_model": {
+          "best_match": false,
+          "ecmwf_aifs025_single": false,
+          "ecmwf_ifs025": false,
+          "gfs_seamless": false,
+          "icon_seamless": false
+        },
+        "models_with_heavy_day": 0.0
+      },
+      "record_n_days": 7930,
+      "ensemble": {
+        "n_members": 51,
+        "three_day_q10_mm": 7.430337965749747,
+        "three_day_q50_mm": 11.831698476994998,
+        "three_day_q90_mm": 21.57172538232412,
+        "three_day_q50_percentile": 39.558638083228246,
+        "p_heavy_day": 0.0,
+        "daily_q50_mm": [
+          2.762422534071076,
+          3.796916702957673,
+          5.172749056329968,
+          0.4834902823087048,
+          1.0030298926184642
+        ],
+        "daily_q90_mm": [
+          4.178167313867471,
+          6.739998725567914,
+          11.792087851927125,
+          2.728010880628903,
+          2.81372233380632
+        ]
+      },
+      "level_basis": {
+        "three_day_percentile": 39.558638083228246,
+        "member_share_with_heavy_day": 0.0,
+        "models_with_heavy_day": 0.0
+      },
+      "temperature": {
+        "model": "ecmwf_aifs025_single",
+        "t2m_max_c": [
+          6.666037404215027,
+          8.899979776273373,
+          7.216719617682108,
+          7.899938514884783,
+          8.16507510533313
+        ],
+        "t2m_mean_c": [
+          4.530808889669744,
+          5.543551809953872,
+          4.2772097372770705,
+          4.3428392132339715,
+          5.109968911336557
+        ],
+        "snowfall_cm": [
+          1.5169538624054781,
+          0.9208368890452882,
+          1.1874307551846028,
+          0.40185969192034254,
+          0.2173530492914106
+        ],
+        "snow_share": [
+          0.6456801748355989,
+          0.7307211548321384,
+          0.3995183036893868,
+          0.376202681081529,
+          0.3646714821079269
+        ],
+        "snow_share_3day": 0.5508014964905478
+      }
+    },
+    "Ranjit Sagar": {
+      "level": "quiet",
+      "watch_days": 3,
+      "heavy_mm": 30.0,
+      "primary_model": "ecmwf_aifs025_single",
+      "observed": {
+        "days": [
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31"
+        ],
+        "rain_mm": [
+          19.305013046352208,
+          4.652018985865331,
+          39.18042481303562,
+          8.674820308414823,
+          1.7848684114873086,
+          0.0
+        ],
+        "sources": [
+          "imd_rt",
+          "imd_rt",
+          "imd_rt",
+          "imd_rt",
+          "imd_rt",
+          "imd_rt"
+        ],
+        "total_mm": 73.59714556515529
+      },
+      "forecast": {
+        "dates": [
+          "2027-01-02",
+          "2027-01-03",
+          "2027-01-04",
+          "2027-01-05",
+          "2027-01-06"
+        ],
+        "by_model_mm": {
+          "best_match": [
+            4.525572556962287,
+            9.612207702324746,
+            9.075811253606123,
+            0.17272239304172532,
+            0.7549790025771066
+          ],
+          "ecmwf_aifs025_single": [
+            4.3329670470337085,
+            4.0240452493816115,
+            10.893384078663457,
+            3.091933244332681,
+            1.435553876605514
+          ],
+          "ecmwf_ifs025": [
+            4.433719036388149,
+            6.554943922972724,
+            8.067149352817973,
+            0.22041584073543188,
+            0.4440683251164502
+          ],
+          "gfs_seamless": [
+            6.641520861217951,
+            3.648204209034745,
+            0.815088084469501,
+            0.0,
+            0.0776705589350298
+          ],
+          "icon_seamless": [
+            1.3902455399713325,
+            4.534137057553276,
+            5.797385756846419,
+            0.0,
+            1.1052537568544742
+          ]
+        },
+        "three_day_mm": {
+          "best_match": 23.213591512893156,
+          "ecmwf_aifs025_single": 19.25039637507878,
+          "ecmwf_ifs025": 19.055812312178844,
+          "gfs_seamless": 11.104813154722198,
+          "icon_seamless": 11.721768354371028
+        },
+        "three_day_percentile": {
+          "best_match": 62.774274905422445,
+          "ecmwf_aifs025_single": 57.20050441361917,
+          "ecmwf_ifs025": 56.84741488020176,
+          "gfs_seamless": 41.097099621689786,
+          "icon_seamless": 42.471626733921816
+        },
+        "heavy_day_by_model": {
+          "best_match": false,
+          "ecmwf_aifs025_single": false,
+          "ecmwf_ifs025": false,
+          "gfs_seamless": false,
+          "icon_seamless": false
+        },
+        "models_with_heavy_day": 0.0
+      },
+      "record_n_days": 7930,
+      "ensemble": {
+        "n_members": 51,
+        "three_day_q10_mm": 13.91930876926825,
+        "three_day_q50_mm": 19.553329901601632,
+        "three_day_q90_mm": 30.69377596631438,
+        "three_day_q50_percentile": 57.75535939470365,
+        "p_heavy_day": 0.0,
+        "daily_q50_mm": [
+          3.8055976923114527,
+          7.12936705117595,
+          7.9617557809433315,
+          0.447643294934183,
+          1.9161710647774595
+        ],
+        "daily_q90_mm": [
+          5.685377097836571,
+          10.831056610916127,
+          15.658869271733607,
+          1.5362906777425593,
+          4.6166875217000225
+        ]
+      },
+      "level_basis": {
+        "three_day_percentile": 57.75535939470365,
+        "member_share_with_heavy_day": 0.0,
+        "models_with_heavy_day": 0.0
+      },
+      "temperature": {
+        "model": "ecmwf_aifs025_single",
+        "t2m_max_c": [
+          3.7214584629581537,
+          5.281694933147391,
+          3.1382065936999397,
+          4.411284816759048,
+          4.8098160470995825
+        ],
+        "t2m_mean_c": [
+          2.0939809928664266,
+          2.7673134459735254,
+          1.2371263605032705,
+          1.4527702675686391,
+          2.2976133787484043
+        ],
+        "snowfall_cm": [
+          1.6773981605572923,
+          1.5199245033409763,
+          2.8606365171921704,
+          0.946247428718215,
+          0.353224340614185
+        ],
+        "snow_share": [
+          0.5530351513175898,
+          0.5395865564365142,
+          0.3751472973392319,
+          0.4371963862750766,
+          0.3515062785874608
+        ],
+        "snow_share_3day": 0.4495609977549023
+      }
+    },
+    "Sutlej local": {
+      "level": "quiet",
+      "watch_days": 3,
+      "heavy_mm": 30.0,
+      "primary_model": "ecmwf_aifs025_single",
+      "observed": {
+        "days": [
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31"
+        ],
+        "rain_mm": [
+          2.3870686348725276,
+          0.32765862989295175,
+          11.146416423358135,
+          2.065629198701938,
+          0.0,
+          0.0
+        ],
+        "sources": [
+          "imd_rt",
+          "imd_rt",
+          "imd_rt",
+          "imd_rt",
+          "imd_rt",
+          "imd_rt"
+        ],
+        "total_mm": 15.926772886825551
+      },
+      "forecast": {
+        "dates": [
+          "2027-01-02",
+          "2027-01-03",
+          "2027-01-04",
+          "2027-01-05",
+          "2027-01-06"
+        ],
+        "by_model_mm": {
+          "best_match": [
+            0.0,
+            0.0,
+            0.001668244754192601,
+            0.0008341223770963005,
+            1.5446824162910051
+          ],
+          "ecmwf_aifs025_single": [
+            0.00885545264313489,
+            0.005487409785016343,
+            0.792196896934713,
+            0.18715713139727155,
+            1.148981509787461
+          ],
+          "ecmwf_ifs025": [
+            0.0008341223770963005,
+            0.0,
+            0.022012216590055707,
+            0.01685886403404536,
+            0.19665680666491428
+          ],
+          "gfs_seamless": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.014732087614478554
+          ],
+          "icon_seamless": [
+            0.029399102745721082,
+            0.0,
+            0.0,
+            0.0,
+            1.9720864501297044
+          ]
+        },
+        "three_day_mm": {
+          "best_match": 0.001668244754192601,
+          "ecmwf_aifs025_single": 0.8065397593628642,
+          "ecmwf_ifs025": 0.02284633896715201,
+          "gfs_seamless": 0.0,
+          "icon_seamless": 0.029399102745721082
+        },
+        "three_day_percentile": {
+          "best_match": 7.023959646910466,
+          "ecmwf_aifs025_single": 14.993694829760404,
+          "ecmwf_ifs025": 7.755359394703657,
+          "gfs_seamless": 0.0,
+          "icon_seamless": 7.755359394703657
+        },
+        "heavy_day_by_model": {
+          "best_match": false,
+          "ecmwf_aifs025_single": false,
+          "ecmwf_ifs025": false,
+          "gfs_seamless": false,
+          "icon_seamless": false
+        },
+        "models_with_heavy_day": 0.0
+      },
+      "record_n_days": 7930,
+      "level_basis": {
+        "three_day_percentile": 14.993694829760404,
+        "member_share_with_heavy_day": null,
+        "models_with_heavy_day": 0.0
+      }
+    }
+  },
+  "bulletin": {
+    "captured_utc": "20270101T105006Z",
+    "source_url": "https://bbmb.gov.in/writereaddata/Portal/images/pdf/res_data.pdf",
+    "bytes": 58507,
+    "sha256": "3e4acfafcac80d2dbdd031a42b49e96d259a73b6dbf3e02264513bfd31f35249",
+    "as_on_date": "03-11-2026",
+    "as_on_time": "06:00",
+    "bhakra_level_ft": 1632.64,
+    "bhakra_inflow_cusecs": 8896,
+    "bhakra_outflow_cusecs": 8100,
+    "pong_level_ft": 1357.15,
+    "pong_inflow_cusecs": 2039,
+    "pong_outflow_cusecs": 13916
+  },
+  "recent_rain_source": {
+    "Beas local": [
+      "imd_rt",
+      "imd_rt",
+      "imd_rt",
+      "imd_rt",
+      "imd_rt",
+      "imd_rt"
+    ],
+    "Bhakra": [
+      "imd_rt",
+      "imd_rt",
+      "imd_rt",
+      "imd_rt",
+      "imd_rt",
+      "imd_rt"
+    ],
+    "Ghaggar Bhankarpur": [
+      "imd_rt",
+      "imd_rt",
+      "imd_rt",
+      "imd_rt",
+      "imd_rt",
+      "imd_rt"
+    ],
+    "Ghaggar Khanauri": [
+      "imd_rt",
+      "imd_rt",
+      "imd_rt",
+      "imd_rt",
+      "imd_rt",
+      "imd_rt"
+    ],
+    "Harike local": [
+      "imd_rt",
+      "imd_rt",
+      "imd_rt",
+      "imd_rt",
+      "imd_rt",
+      "imd_rt"
+    ],
+    "Pong": [
+      "imd_rt",
+      "imd_rt",
+      "imd_rt",
+      "imd_rt",
+      "imd_rt",
+      "imd_rt"
+    ],
+    "Ranjit Sagar": [
+      "imd_rt",
+      "imd_rt",
+      "imd_rt",
+      "imd_rt",
+      "imd_rt",
+      "imd_rt"
+    ],
+    "Sutlej local": [
+      "imd_rt",
+      "imd_rt",
+      "imd_rt",
+      "imd_rt",
+      "imd_rt",
+      "imd_rt"
+    ]
+  }
+}
