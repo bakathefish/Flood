@@ -1,31 +1,26 @@
 {
- "generated_utc": "2026-12-30T23:17:00Z",
+ "generated_utc": "2027-01-01T23:16:10Z",
  "source": "Sentinel-1 RTC via Microsoft Planetary Computer (anonymous STAC)",
  "reference": "pre-monsoon VV dry-season median, 150 m (see monitor/reference)",
  "lookback_days": 12,
  "alert_floor_km2": 25.0,
- "latest_pass": "2026-12-30",
- "latest_pass_utc": "2026-12-30T00:51:45.818199Z",
- "new_scenes": 4,
+ "latest_pass": "2027-01-01",
+ "latest_pass_utc": "2027-01-01T13:11:56.322030Z",
+ "new_scenes": 1,
  "backlog_skipped": false,
  "skipped_dates": [],
- "coverage_fraction": 0.349,
- "total_flooded_km2": 0.6,
+ "coverage_fraction": 0.0,
+ "total_flooded_km2": 0.0,
  "passes": [
   {
-   "date": "2026-12-30",
-   "scenes": 4,
-   "total_flooded_km2": 0.6,
+   "date": "2027-01-01",
+   "scenes": 1,
+   "total_flooded_km2": 0.0,
    "flagged": 0,
-   "coverage_fraction": 0.349
+   "coverage_fraction": 0.0
   }
  ],
  "districts": [
-  {
-   "district": "Rupnagar",
-   "flooded_km2": 0.6,
-   "flooded_fraction": 0.0004
-  },
   {
    "district": "Amritsar",
    "flooded_km2": 0.0,
@@ -103,6 +98,11 @@
   },
   {
    "district": "Patiala",
+   "flooded_km2": 0.0,
+   "flooded_fraction": 0.0
+  },
+  {
+   "district": "Rupnagar",
    "flooded_km2": 0.0,
    "flooded_fraction": 0.0
   },
